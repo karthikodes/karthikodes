@@ -1,27 +1,50 @@
-# Hi, I'm Karthik
+<p align="center">
+  <img src="header.svg" width="100%" alt="Karthik Reddy: builds AI agents and automation. Next up: making games run faster on Mac.">
+</p>
 
-I build small AI tools that do one job well, and make reels about them as [@karthikodes](https://instagram.com/karthikodes). AI without the hype.
+<p align="center"><samp>
+  <a href="https://karthikodes.com">karthikodes.com</a> ·
+  <a href="https://instagram.com/karthikodes">instagram</a> ·
+  <a href="https://github.com/karthikodes/drops">free drops</a>
+</samp></p>
 
-[website](https://karthikodes.com) · [instagram](https://instagram.com/karthikodes) · [free drops](https://github.com/karthikodes/drops)
+### `~/now`
 
-**Now:** 🎮 making games run faster on Apple Silicon. That repo is coming soon.
+> 🎮 **Making games run faster on Apple Silicon.** A new repo is in the works. Watch this space.
 
-## Things I've made
+### `~/projects`
 
-- **[jobhound](https://github.com/karthikodes/jobhound)**: Claude finds the jobs that fit you every morning, scored against the real job description. No auto-apply.
-- **[claude-usage-monitor](https://github.com/karthikodes/claude-usage-monitor)**: your Claude Code limits in the macOS menu bar, with reset timers and projected use.
-- **[lean-coding-rules](https://github.com/karthikodes/lean-coding-rules)**: five rules for clean AI coding diffs, with the sources and none of the made-up stats.
-- **[drops](https://github.com/karthikodes/drops)**: the free files from my reels. Comment the keyword on a reel, get the folder.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Latest drops
+**🐺 [jobhound](https://github.com/karthikodes/jobhound)**<br>
+Claude finds the jobs that fit you every morning and says why. No auto-apply.
 
-- [gmail-mcp](https://github.com/karthikodes/drops/tree/main/gmail-mcp): move your Gmail agent onto Google's MCP server before the 1 Feb 2027 cutoff
-- [motion](https://github.com/karthikodes/drops/tree/main/motion): make Claude animate like a studio, 12 motion rules with code
-- [auto](https://github.com/karthikodes/drops/tree/main/auto): a free job-application autopilot with Playwright and Claude Code that stops before Submit
-- [roadmap](https://github.com/karthikodes/drops/tree/main/roadmap): turn one job post into 8 weeks of public projects
+</td>
+<td width="50%" valign="top">
 
-[All 14 drops](https://github.com/karthikodes/drops)
+**📊 [claude-usage-monitor](https://github.com/karthikodes/claude-usage-monitor)**<br>
+Your Claude Code limits in the macOS menu bar, with reset timers and alerts.
 
-## Open source
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-I also send fixes and speedups to [TensorFold](https://github.com/ashhart/TensorFold), an LLM inference engine, from testing on my Mac.
+**✂️ [lean-coding-rules](https://github.com/karthikodes/lean-coding-rules)**<br>
+Five rules for clean AI coding diffs. Sourced, with no made-up stats.
+
+</td>
+<td width="50%" valign="top">
+
+**📦 [drops](https://github.com/karthikodes/drops)**<br>
+Free Claude skills, prompts and setups, one folder each.
+
+</td>
+</tr>
+</table>
+
+### `~/open-source`
+
+Fixes and speedups for [TensorFold](https://github.com/ashhart/TensorFold), an LLM inference engine, found by testing on my Mac.
