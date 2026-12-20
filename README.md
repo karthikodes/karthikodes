@@ -10,36 +10,28 @@
 
 ### `~/now`
 
-> 🎮 **Making games run faster on Apple Silicon.** A new repo is in the works. Watch this space.
+> 🎮 **Coming soon: faster Windows games on Mac.** A shorter DirectX 12 to Metal 4 path, tested first on ARK: Survival Ascended on Apple Silicon.
 
 ### `~/projects`
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 **🐺 [jobhound](https://github.com/karthikodes/jobhound)**<br>
 Claude finds the jobs that fit you every morning and says why. No auto-apply.
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 **📊 [claude-usage-monitor](https://github.com/karthikodes/claude-usage-monitor)**<br>
 Your Claude Code limits in the macOS menu bar, with reset timers and alerts.
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 **✂️ [lean-coding-rules](https://github.com/karthikodes/lean-coding-rules)**<br>
 Five rules for clean AI coding diffs. Sourced, with no made-up stats.
-
-</td>
-<td width="50%" valign="top">
-
-**📦 [drops](https://github.com/karthikodes/drops)**<br>
-Free Claude skills, prompts and setups, one folder each.
 
 </td>
 </tr>
@@ -47,4 +39,7 @@ Free Claude skills, prompts and setups, one folder each.
 
 ### `~/open-source`
 
-Contributing to [TensorFold](https://github.com/ashhart/TensorFold) and [Opensky](https://github.com/saadkamal/opensky).
+Fixes I've sent upstream after testing on my Mac:
+
+- **[TensorFold](https://github.com/ashhart/TensorFold)**, an LLM inference engine: 8 merged. Qwen3.5 2B decodes about 10% faster on an M4 Max ([#6480](https://github.com/ashhart/TensorFold/pull/6480)), and the Mac test builds compile again ([#10622](https://github.com/ashhart/TensorFold/pull/10622)).
+- **[Opensky](https://github.com/saadkamal/opensky)**, a voice-controlled desktop agent: 2 merged. Its CLI now opens Movies on a Mac instead of a missing Videos folder ([#558](https://github.com/saadkamal/opensky/pull/558)), and a login test no longer leaves 18 temp folders per run ([#560](https://github.com/saadkamal/opensky/pull/560)).
