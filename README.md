@@ -47,7 +47,4 @@ Free Claude skills, prompts and setups, one folder each.
 
 ### `~/open-source`
 
-Small fixes I find by testing open-source AI tools on my Mac:
-
-- [TensorFold](https://github.com/ashhart/TensorFold), an LLM inference engine: fixes and speedups for Apple Silicon.
-- [Opensky](https://github.com/saadkamal/opensky), a desktop agent you control by voice: a macOS fix and a test fix.
+Contributing to [TensorFold](https://github.com/ashhart/TensorFold) and [Opensky](https://github.com/saadkamal/opensky).
