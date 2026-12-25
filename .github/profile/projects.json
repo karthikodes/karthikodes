@@ -1,0 +1,24 @@
+{
+  "user": "karthikodes",
+  "landedInAnotherPull": [
+    { "repo": "ashhart/TensorFold", "pull": 10210, "date": "2026-12-18T03:39:35Z" },
+    { "repo": "ashhart/TensorFold", "pull": 10857, "date": "2026-12-20T08:36:00Z" },
+    { "repo": "saadkamal/opensky", "pull": 558, "date": "2026-12-20T16:47:37Z" },
+    { "repo": "saadkamal/opensky", "pull": 581, "date": "2026-12-20T22:46:49Z" }
+  ],
+  "tiles": [
+    { "repo": "ashhart/TensorFold", "name": "TensorFold", "picture": "tensorfold", "text": "LLM inference engine. Qwen3.5 2B decodes about 10% faster on an M4 Max", "pulls": [6480] },
+    { "repo": "saadkamal/opensky", "name": "Opensky", "picture": "opensky", "text": "Voice control for your desktop. It opens Movies on a Mac instead of a missing Videos folder", "pulls": [558, 563] },
+    { "repo": "thedotmack/claude-mem", "name": "claude-mem", "picture": "claude-mem", "text": "Memory for coding agents. It no longer stops saving when your network uses a proxy", "pulls": [7967] },
+    { "repo": "tw93/Mole", "name": "Mole", "picture": "mole", "text": "Mac cleaner. It catches runaway apps on Macs with over 400 processes", "pulls": [2668] },
+    { "repo": "psf/black", "name": "Black", "picture": "black", "text": "Python code formatter. Its preview style no longer crashes on some f-strings in match statements", "pulls": [5956] },
+    { "repo": "nicolargo/glances", "name": "Glances", "picture": "glances", "text": "System monitor for the terminal. Docker disk use now counts every disk", "pulls": [4000] },
+    { "repo": "ast-grep/ast-grep", "name": "ast-grep", "picture": "ast-grep", "text": "Searches and rewrites code by its structure. A new project's settings now work on other people's computers too", "pulls": [3213] },
+    { "repo": "steipete/CodexBar", "name": "CodexBar", "picture": "codexbar", "text": "AI coding limits in the Mac menu bar. Updates older than a day now show their date", "pulls": [5831] },
+    { "repo": "katspaugh/wavesurfer.js", "name": "wavesurfer", "picture": "wavesurfer", "text": "Audio waveform player. The cursor goes back to the start when a new track loads", "pulls": [4500] },
+    { "repo": "carthage-software/mago", "name": "Mago", "picture": "mago", "text": "Checks and formats PHP code. The formatter no longer deletes some comments", "pulls": [3212] },
+    { "repo": "python-visualization/folium", "name": "folium", "picture": "folium", "text": "Interactive maps in Python. Maps save again when a style uses numpy numbers", "pulls": [2459] },
+    { "repo": "docmd-io/docmd", "name": "docmd", "picture": "docmd", "text": "Turns Markdown into a docs site. Working links are no longer reported as broken", "pulls": [331] },
+    { "repo": "rsheftel/pandas_market_calendars", "name": "pandas market calendars", "picture": "pandas-market-calendars", "text": "Trading hours of stock exchanges. Korea's late opening days are now right", "pulls": [573] }
+  ]
+}

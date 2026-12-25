@@ -1,37 +1,29 @@
 <p align="center">
-  <img src="header.svg" width="100%" alt="Karthik Reddy: builds AI agents and automation. Next up: making games run faster on Mac.">
+  <img src="art/banner.svg" width="100%" alt="Karthik Reddy. A neon Dubai at night: a dinosaur runs along the street, a figure swings between towers and a robot talks on a roof.">
 </p>
 
-<p align="center"><samp>
-  <a href="https://karthikodes.com">karthikodes.com</a> ·
-  <a href="https://instagram.com/karthikodes">instagram</a> ·
-  <a href="https://github.com/karthikodes/drops">free drops</a>
-</samp></p>
+I'm Karthik, an AI engineer in Dubai. I lead AI projects for big companies, then go home and write graphics code for a dinosaur game that only runs on Windows. I own a Mac. Apparently that makes it my problem.
 
-### `~/now`
-
-> 🎮 **Coming soon: faster Windows games on Mac.** A shorter DirectX 12 to Metal 4 path, tested first on ARK: Survival Ascended on Apple Silicon.
+Same rule in both jobs: **if I haven't tested it, I don't say it.**
 
 ### `~/projects`
 
+Small tools I built because I needed them.
+
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-**🐺 [jobhound](https://github.com/karthikodes/jobhound)**<br>
-Claude finds the jobs that fit you every morning and says why. No auto-apply.
-
-</td>
-<td width="33%" valign="top">
-
-**📊 [claude-usage-monitor](https://github.com/karthikodes/claude-usage-monitor)**<br>
-Your Claude Code limits in the macOS menu bar, with reset timers and alerts.
+<a href="https://github.com/karthikodes/claude-usage-monitor"><img src="art/claude-usage-monitor.svg" width="100%" alt="claude-usage-monitor"></a><br>
+**[claude-usage-monitor](https://github.com/karthikodes/claude-usage-monitor)**<br>
+<sub>Sits in the Mac menu bar and tells me at 80%, before Claude cuts me off mid-sentence.</sub>
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-**✂️ [lean-coding-rules](https://github.com/karthikodes/lean-coding-rules)**<br>
-Five rules for clean AI coding diffs. Sourced, with no made-up stats.
+<a href="https://github.com/karthikodes/lean-coding-rules"><img src="art/lean-coding-rules.svg" width="100%" alt="lean-coding-rules"></a><br>
+**[lean-coding-rules](https://github.com/karthikodes/lean-coding-rules)**<br>
+<sub>Five rules that ask an AI to fix the one line I meant and leave the rest alone.</sub>
 
 </td>
 </tr>
@@ -39,8 +31,115 @@ Five rules for clean AI coding diffs. Sourced, with no made-up stats.
 
 ### `~/open-source`
 
-Fixes I've sent upstream after testing on my Mac:
+<!-- open-source: written by .github/profile/update.mjs -->
 
-- **[TensorFold](https://github.com/ashhart/TensorFold)**, an LLM inference engine: 10 merged. Qwen3.5 2B decodes about 10% faster on an M4 Max ([#6480](https://github.com/ashhart/TensorFold/pull/6480)), and the Mac test builds compile again ([#10622](https://github.com/ashhart/TensorFold/pull/10622)).
-- **[Opensky](https://github.com/saadkamal/opensky)**, a voice-controlled desktop agent: 6 merged. Its CLI and its AI now point to Movies on a Mac instead of a missing Videos folder ([#558](https://github.com/saadkamal/opensky/pull/558), [#563](https://github.com/saadkamal/opensky/pull/563)), and a login test no longer leaves 18 temp folders per run ([#560](https://github.com/saadkamal/opensky/pull/560)).
-- **[claude-mem](https://github.com/thedotmack/claude-mem)**, a memory plugin for Claude Code: 1 merged. A background refresh running under another user account is no longer marked as failed ([#7726](https://github.com/thedotmack/claude-mem/pull/7726)).
+Projects I've contributed to, with one fix from each.
+
+<img src="art/city.svg" width="100%" alt="A small city at night, with a lit window for each contribution.">
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://github.com/ashhart/TensorFold"><img src="open-source/tensorfold.webp" width="100%" alt="TensorFold"></a><br>
+**[TensorFold](https://github.com/ashhart/TensorFold)** · 12 merged<br>
+<sub>LLM inference engine. Qwen3.5 2B decodes about 10% faster on an M4 Max ([#6480](https://github.com/ashhart/TensorFold/pull/6480)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/saadkamal/opensky"><img src="open-source/opensky.webp" width="100%" alt="Opensky"></a><br>
+**[Opensky](https://github.com/saadkamal/opensky)** · 6 merged<br>
+<sub>Voice control for your desktop. It opens Movies on a Mac instead of a missing Videos folder ([#558](https://github.com/saadkamal/opensky/pull/558), [#563](https://github.com/saadkamal/opensky/pull/563)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/thedotmack/claude-mem"><img src="open-source/claude-mem.webp" width="100%" alt="claude-mem"></a><br>
+**[claude-mem](https://github.com/thedotmack/claude-mem)** · 3 merged<br>
+<sub>Memory for coding agents. It no longer stops saving when your network uses a proxy ([#7967](https://github.com/thedotmack/claude-mem/pull/7967)).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://github.com/tw93/Mole"><img src="open-source/mole.webp" width="100%" alt="Mole"></a><br>
+**[Mole](https://github.com/tw93/Mole)** · 2 merged<br>
+<sub>Mac cleaner. It catches runaway apps on Macs with over 400 processes ([#2668](https://github.com/tw93/Mole/pull/2668)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/nicolargo/glances"><img src="open-source/glances.webp" width="100%" alt="Glances"></a><br>
+**[Glances](https://github.com/nicolargo/glances)** · 2 merged<br>
+<sub>System monitor for the terminal. Docker disk use now counts every disk ([#4000](https://github.com/nicolargo/glances/pull/4000)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/steipete/CodexBar"><img src="open-source/codexbar.webp" width="100%" alt="CodexBar"></a><br>
+**[CodexBar](https://github.com/steipete/CodexBar)** · 2 merged<br>
+<sub>AI coding limits in the Mac menu bar. Updates older than a day now show their date ([#5831](https://github.com/steipete/CodexBar/pull/5831)).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://github.com/psf/black"><img src="open-source/black.webp" width="100%" alt="Black"></a><br>
+**[Black](https://github.com/psf/black)** · 1 merged<br>
+<sub>Python code formatter. Its preview style no longer crashes on some f-strings in match statements ([#5956](https://github.com/psf/black/pull/5956)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/ast-grep/ast-grep"><img src="open-source/ast-grep.webp" width="100%" alt="ast-grep"></a><br>
+**[ast-grep](https://github.com/ast-grep/ast-grep)** · 1 merged<br>
+<sub>Searches and rewrites code by its structure. A new project's settings now work on other people's computers too ([#3213](https://github.com/ast-grep/ast-grep/pull/3213)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/katspaugh/wavesurfer.js"><img src="open-source/wavesurfer.webp" width="100%" alt="wavesurfer"></a><br>
+**[wavesurfer](https://github.com/katspaugh/wavesurfer.js)** · 1 merged<br>
+<sub>Audio waveform player. The cursor goes back to the start when a new track loads ([#4500](https://github.com/katspaugh/wavesurfer.js/pull/4500)).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://github.com/carthage-software/mago"><img src="open-source/mago.webp" width="100%" alt="Mago"></a><br>
+**[Mago](https://github.com/carthage-software/mago)** · 1 merged<br>
+<sub>Checks and formats PHP code. The formatter no longer deletes some comments ([#3212](https://github.com/carthage-software/mago/pull/3212)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/python-visualization/folium"><img src="open-source/folium.webp" width="100%" alt="folium"></a><br>
+**[folium](https://github.com/python-visualization/folium)** · 1 merged<br>
+<sub>Interactive maps in Python. Maps save again when a style uses numpy numbers ([#2459](https://github.com/python-visualization/folium/pull/2459)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/docmd-io/docmd"><img src="open-source/docmd.webp" width="100%" alt="docmd"></a><br>
+**[docmd](https://github.com/docmd-io/docmd)** · 1 merged<br>
+<sub>Turns Markdown into a docs site. Working links are no longer reported as broken ([#331](https://github.com/docmd-io/docmd/pull/331)).</sub>
+
+</td>
+</tr>
+</table>
+
+Also merged: [pandas market calendars](https://github.com/rsheftel/pandas_market_calendars) (1).
+
+<sub>Pictures of the tools, most of them from the projects themselves.</sub>
+
+<!-- /open-source -->
+
+<p align="center"><samp>
+  <a href="https://karthikodes.com">karthikodes.com</a> ·
+  <a href="https://instagram.com/karthikodes">instagram</a> ·
+  <a href="https://github.com/karthikodes/drops">free drops</a>
+</samp></p>

@@ -1,0 +1,28 @@
+name: Update the open-source numbers
+on:
+  schedule:
+    - cron: "17 3 * * *" # 07:17 in Dubai
+  push:
+    branches: [main]
+    paths: [".github/profile/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Count, and save only if something changed
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          news=$(node .github/profile/update.mjs)
+          echo "$news"
+          git add README.md art/city.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Open source: ${news%%$'\n'*}"
+          git push
