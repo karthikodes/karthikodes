@@ -8,22 +8,29 @@ Same rule in both jobs: **if I haven't tested it, I don't say it.**
 
 ### `~/projects`
 
-Small tools I built because I needed them.
+Two I needed, one I didn't.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <a href="https://github.com/karthikodes/claude-usage-monitor"><img src="art/claude-usage-monitor.svg" width="100%" alt="claude-usage-monitor"></a><br>
 **[claude-usage-monitor](https://github.com/karthikodes/claude-usage-monitor)**<br>
 <sub>Sits in the Mac menu bar and tells me at 80%, before Claude cuts me off mid-sentence.</sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <a href="https://github.com/karthikodes/lean-coding-rules"><img src="art/lean-coding-rules.svg" width="100%" alt="lean-coding-rules"></a><br>
 **[lean-coding-rules](https://github.com/karthikodes/lean-coding-rules)**<br>
 <sub>Five rules that ask an AI to fix the one line I meant and leave the rest alone.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/karthikodes/swing-shift"><img src="art/swing-shift.webp" width="100%" alt="swing-shift: a masked acrobat swinging down a Manhattan avenue"></a><br>
+**[swing-shift](https://github.com/karthikodes/swing-shift)**<br>
+<sub>Swing through a real-map Manhattan in your browser. Car roofs go boing.</sub>
 
 </td>
 </tr>
