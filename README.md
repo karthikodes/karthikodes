@@ -36,6 +36,13 @@ Two I needed, one I didn't.
 </tr>
 </table>
 
+### `~/next`
+
+<img src="art/white.webp" width="100%" alt="White, a whiteboard. Someone asks how an order reaches their door, Claude draws the steps, and they move a box while Claude is still drawing.">
+
+**White** is a whiteboard you and your AI draw on at the same time. You ask, it draws, and you can drag things around while it's still busy. If you both grab the same box, you win.<br>
+<sub>Works with Claude and Codex, runs on your own computer. Still building it. Open source soon.</sub>
+
 ### `~/open-source`
 
 <!-- open-source: written by .github/profile/update.mjs -->
