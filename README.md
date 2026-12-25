@@ -38,10 +38,13 @@ Two I needed, one I didn't.
 
 ### `~/next`
 
-<img src="art/white-zoom.webp" width="100%" alt="White, a whiteboard. The view zooms into a box called Web shop, which holds a board of its own, then into Checkout, then Payment, and on until it is back at the first board.">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="art/white-night.gif">
+<img src="art/white-day.gif" width="100%" alt="White, a whiteboard. Someone asks for a drawing of their assistant, Claude draws the boxes while they move one, then they press the box called AWS and see what is inside it.">
+</picture>
 
-**White** is a whiteboard you and your AI draw on at the same time. You ask, it draws, and you can drag things around while it's still busy. Every box can hold a whole board of its own, so you can just keep zooming in.<br>
-<sub>Ask for a statement of work or an architecture picture and it starts from a proper structure. Works with Claude and Codex, runs on your own computer. Still building it, and the zoom above is an early version. Open source soon.</sub>
+**White** is a whiteboard you and your AI draw on at the same time. You ask, it draws, and you can drag things around while it's still busy. Every box can hold a whole board of its own: press AWS and you see what's inside.<br>
+<sub>Ask for a statement of work or an architecture picture and it starts from a proper structure. Works with Claude and Codex, runs on your own computer. Still building it, and this is how it will look. Open source soon.</sub>
 
 ### `~/open-source`
 
