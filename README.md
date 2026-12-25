@@ -44,7 +44,7 @@ Two I needed, one I didn't.
 </picture></a>
 
 **[White](https://github.com/karthikodes/White)** is a whiteboard you and your AI draw on at the same time. You ask, it draws, and you can drag things around while it's still busy.<br>
-<sub>Open source, works with Claude and Codex, runs on your own computer. An early version: opening a box to see inside, as above, comes next.</sub>
+<sub>Open source, works with Claude and Codex, runs on your own computer. An early version, and it changes every day.</sub>
 
 ### `~/open-source`
 
