@@ -71,16 +71,16 @@ Projects I've contributed to, with one fix from each.
 <tr>
 <td width="33%" valign="top">
 
-<a href="https://github.com/nicolargo/glances"><img src="open-source/glances.webp" width="100%" alt="Glances"></a><br>
-**[Glances](https://github.com/nicolargo/glances)** · 3 merged<br>
-<sub>System monitor for the terminal. Docker disk use now counts every disk ([#4000](https://github.com/nicolargo/glances/pull/4000)).</sub>
+<a href="https://github.com/tw93/Mole"><img src="open-source/mole.webp" width="100%" alt="Mole"></a><br>
+**[Mole](https://github.com/tw93/Mole)** · 3 merged<br>
+<sub>Mac cleaner. It catches runaway apps on Macs with over 400 processes ([#2668](https://github.com/tw93/Mole/pull/2668)).</sub>
 
 </td>
 <td width="33%" valign="top">
 
-<a href="https://github.com/tw93/Mole"><img src="open-source/mole.webp" width="100%" alt="Mole"></a><br>
-**[Mole](https://github.com/tw93/Mole)** · 2 merged<br>
-<sub>Mac cleaner. It catches runaway apps on Macs with over 400 processes ([#2668](https://github.com/tw93/Mole/pull/2668)).</sub>
+<a href="https://github.com/nicolargo/glances"><img src="open-source/glances.webp" width="100%" alt="Glances"></a><br>
+**[Glances](https://github.com/nicolargo/glances)** · 3 merged<br>
+<sub>System monitor for the terminal. Docker disk use now counts every disk ([#4000](https://github.com/nicolargo/glances/pull/4000)).</sub>
 
 </td>
 <td width="33%" valign="top">
