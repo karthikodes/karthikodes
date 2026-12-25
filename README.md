@@ -71,16 +71,16 @@ Projects I've contributed to, with one fix from each.
 <tr>
 <td width="33%" valign="top">
 
-<a href="https://github.com/tw93/Mole"><img src="open-source/mole.webp" width="100%" alt="Mole"></a><br>
-**[Mole](https://github.com/tw93/Mole)** · 2 merged<br>
-<sub>Mac cleaner. It catches runaway apps on Macs with over 400 processes ([#2668](https://github.com/tw93/Mole/pull/2668)).</sub>
+<a href="https://github.com/nicolargo/glances"><img src="open-source/glances.webp" width="100%" alt="Glances"></a><br>
+**[Glances](https://github.com/nicolargo/glances)** · 3 merged<br>
+<sub>System monitor for the terminal. Docker disk use now counts every disk ([#4000](https://github.com/nicolargo/glances/pull/4000)).</sub>
 
 </td>
 <td width="33%" valign="top">
 
-<a href="https://github.com/nicolargo/glances"><img src="open-source/glances.webp" width="100%" alt="Glances"></a><br>
-**[Glances](https://github.com/nicolargo/glances)** · 2 merged<br>
-<sub>System monitor for the terminal. Docker disk use now counts every disk ([#4000](https://github.com/nicolargo/glances/pull/4000)).</sub>
+<a href="https://github.com/tw93/Mole"><img src="open-source/mole.webp" width="100%" alt="Mole"></a><br>
+**[Mole](https://github.com/tw93/Mole)** · 2 merged<br>
+<sub>Mac cleaner. It catches runaway apps on Macs with over 400 processes ([#2668](https://github.com/tw93/Mole/pull/2668)).</sub>
 
 </td>
 <td width="33%" valign="top">
@@ -94,32 +94,32 @@ Projects I've contributed to, with one fix from each.
 <tr>
 <td width="33%" valign="top">
 
+<a href="https://github.com/katspaugh/wavesurfer.js"><img src="open-source/wavesurfer.webp" width="100%" alt="wavesurfer"></a><br>
+**[wavesurfer](https://github.com/katspaugh/wavesurfer.js)** · 2 merged<br>
+<sub>Audio waveform player. The cursor goes back to the start when a new track loads ([#4500](https://github.com/katspaugh/wavesurfer.js/pull/4500)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/carthage-software/mago"><img src="open-source/mago.webp" width="100%" alt="Mago"></a><br>
+**[Mago](https://github.com/carthage-software/mago)** · 2 merged<br>
+<sub>Checks and formats PHP code. The formatter no longer deletes some comments ([#3212](https://github.com/carthage-software/mago/pull/3212)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/psf/black"><img src="open-source/black.webp" width="100%" alt="Black"></a><br>
 **[Black](https://github.com/psf/black)** · 1 merged<br>
 <sub>Python code formatter. Its preview style no longer crashes on some f-strings in match statements ([#5956](https://github.com/psf/black/pull/5956)).</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/ast-grep/ast-grep"><img src="open-source/ast-grep.webp" width="100%" alt="ast-grep"></a><br>
-**[ast-grep](https://github.com/ast-grep/ast-grep)** · 1 merged<br>
-<sub>Searches and rewrites code by its structure. A new project's settings now work on other people's computers too ([#3213](https://github.com/ast-grep/ast-grep/pull/3213)).</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/katspaugh/wavesurfer.js"><img src="open-source/wavesurfer.webp" width="100%" alt="wavesurfer"></a><br>
-**[wavesurfer](https://github.com/katspaugh/wavesurfer.js)** · 1 merged<br>
-<sub>Audio waveform player. The cursor goes back to the start when a new track loads ([#4500](https://github.com/katspaugh/wavesurfer.js/pull/4500)).</sub>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-<a href="https://github.com/carthage-software/mago"><img src="open-source/mago.webp" width="100%" alt="Mago"></a><br>
-**[Mago](https://github.com/carthage-software/mago)** · 1 merged<br>
-<sub>Checks and formats PHP code. The formatter no longer deletes some comments ([#3212](https://github.com/carthage-software/mago/pull/3212)).</sub>
+<a href="https://github.com/ast-grep/ast-grep"><img src="open-source/ast-grep.webp" width="100%" alt="ast-grep"></a><br>
+**[ast-grep](https://github.com/ast-grep/ast-grep)** · 1 merged<br>
+<sub>Searches and rewrites code by its structure. A new project's settings now work on other people's computers too ([#3213](https://github.com/ast-grep/ast-grep/pull/3213)).</sub>
 
 </td>
 <td width="33%" valign="top">
