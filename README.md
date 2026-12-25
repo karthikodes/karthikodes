@@ -118,13 +118,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/rsheftel/pandas_market_calendars"><img src="open-source/pandas-market-calendars.webp" width="100%" alt="pandas market calendars"></a><br>
+**[pandas market calendars](https://github.com/rsheftel/pandas_market_calendars)** · 2 merged<br>
+<sub>Trading hours of stock exchanges. Korea's late opening days are now right ([#573](https://github.com/rsheftel/pandas_market_calendars/pull/573)).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
 <a href="https://github.com/psf/black"><img src="open-source/black.webp" width="100%" alt="Black"></a><br>
 **[Black](https://github.com/psf/black)** · 1 merged<br>
 <sub>Python code formatter. Its preview style no longer crashes on some f-strings in match statements ([#5956](https://github.com/psf/black/pull/5956)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/ast-grep/ast-grep"><img src="open-source/ast-grep.webp" width="100%" alt="ast-grep"></a><br>
@@ -139,17 +146,10 @@ Projects I've contributed to, with one fix from each.
 <sub>Loads and stores pictures in iPhone and Mac apps. Some pictures with round corners no longer download again after a restart ([#2683](https://github.com/onevcat/Kingfisher/pull/2683)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/python-visualization/folium"><img src="open-source/folium.webp" width="100%" alt="folium"></a><br>
-**[folium](https://github.com/python-visualization/folium)** · 1 merged<br>
-<sub>Interactive maps in Python. Maps save again when a style uses numpy numbers ([#2459](https://github.com/python-visualization/folium/pull/2459)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [pandas market calendars](https://github.com/rsheftel/pandas_market_calendars) (1), [docmd](https://github.com/docmd-io/docmd) (1).
+Also merged: [folium](https://github.com/python-visualization/folium) (1), [docmd](https://github.com/docmd-io/docmd) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
