@@ -124,22 +124,22 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/onevcat/Kingfisher"><img src="open-source/kingfisher.webp" width="100%" alt="Kingfisher"></a><br>
+**[Kingfisher](https://github.com/onevcat/Kingfisher)** · 1 merged<br>
+<sub>Loads and stores pictures in iPhone and Mac apps. Some pictures with round corners no longer download again after a restart ([#2683](https://github.com/onevcat/Kingfisher/pull/2683)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/python-visualization/folium"><img src="open-source/folium.webp" width="100%" alt="folium"></a><br>
 **[folium](https://github.com/python-visualization/folium)** · 1 merged<br>
 <sub>Interactive maps in Python. Maps save again when a style uses numpy numbers ([#2459](https://github.com/python-visualization/folium/pull/2459)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/docmd-io/docmd"><img src="open-source/docmd.webp" width="100%" alt="docmd"></a><br>
-**[docmd](https://github.com/docmd-io/docmd)** · 1 merged<br>
-<sub>Turns Markdown into a docs site. Working links are no longer reported as broken ([#331](https://github.com/docmd-io/docmd/pull/331)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [pandas market calendars](https://github.com/rsheftel/pandas_market_calendars) (1).
+Also merged: [pandas market calendars](https://github.com/rsheftel/pandas_market_calendars) (1), [docmd](https://github.com/docmd-io/docmd) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 

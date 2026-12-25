@@ -14,6 +14,7 @@
     { "repo": "psf/black", "name": "Black", "picture": "black", "text": "Python code formatter. Its preview style no longer crashes on some f-strings in match statements", "pulls": [5956] },
     { "repo": "nicolargo/glances", "name": "Glances", "picture": "glances", "text": "System monitor for the terminal. Docker disk use now counts every disk", "pulls": [4000] },
     { "repo": "ast-grep/ast-grep", "name": "ast-grep", "picture": "ast-grep", "text": "Searches and rewrites code by its structure. A new project's settings now work on other people's computers too", "pulls": [3213] },
+    { "repo": "onevcat/Kingfisher", "name": "Kingfisher", "picture": "kingfisher", "text": "Loads and stores pictures in iPhone and Mac apps. Some pictures with round corners no longer download again after a restart", "pulls": [2683] },
     { "repo": "steipete/CodexBar", "name": "CodexBar", "picture": "codexbar", "text": "AI coding limits in the Mac menu bar. Updates older than a day now show their date", "pulls": [5831] },
     { "repo": "katspaugh/wavesurfer.js", "name": "wavesurfer", "picture": "wavesurfer", "text": "Audio waveform player. The cursor goes back to the start when a new track loads", "pulls": [4500] },
     { "repo": "carthage-software/mago", "name": "Mago", "picture": "mago", "text": "Checks and formats PHP code. The formatter no longer deletes some comments", "pulls": [3212] },
