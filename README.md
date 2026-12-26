@@ -157,22 +157,22 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/opengeos/GeoLibre"><img src="open-source/geolibre.webp" width="100%" alt="GeoLibre"></a><br>
+**[GeoLibre](https://github.com/opengeos/GeoLibre)** · 1 merged<br>
+<sub>Maps and geodata in the browser. Cities with negative coordinates no longer go missing after a CSV export ([#4341](https://github.com/opengeos/GeoLibre/pull/4341)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/o2sh/onefetch"><img src="open-source/onefetch.webp" width="100%" alt="onefetch"></a><br>
 **[onefetch](https://github.com/o2sh/onefetch)** · 1 merged<br>
 <sub>Sums up a Git project in the terminal. Changes no longer drop out of its Pending line once they are staged ([#1995](https://github.com/o2sh/onefetch/pull/1995)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/python-visualization/folium"><img src="open-source/folium.webp" width="100%" alt="folium"></a><br>
-**[folium](https://github.com/python-visualization/folium)** · 1 merged<br>
-<sub>Interactive maps in Python. Maps save again when a style uses numpy numbers ([#2459](https://github.com/python-visualization/folium/pull/2459)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [docmd](https://github.com/docmd-io/docmd) (1).
+Also merged: [folium](https://github.com/python-visualization/folium) (1), [docmd](https://github.com/docmd-io/docmd) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
