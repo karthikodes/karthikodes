@@ -95,13 +95,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/ast-grep/ast-grep"><img src="open-source/ast-grep.webp" width="100%" alt="ast-grep"></a><br>
+**[ast-grep](https://github.com/ast-grep/ast-grep)** · 2 merged<br>
+<sub>Searches and rewrites code by its structure. In a Vue or HTML file it now saves the changes to every script, not only the last one ([#3218](https://github.com/ast-grep/ast-grep/pull/3218)).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
 <a href="https://github.com/steipete/CodexBar"><img src="open-source/codexbar.webp" width="100%" alt="CodexBar"></a><br>
 **[CodexBar](https://github.com/steipete/CodexBar)** · 2 merged<br>
 <sub>AI coding limits in the Mac menu bar. Updates older than a day now show their date ([#5831](https://github.com/steipete/CodexBar/pull/5831)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/katspaugh/wavesurfer.js"><img src="open-source/wavesurfer.webp" width="100%" alt="wavesurfer"></a><br>
@@ -116,6 +123,8 @@ Projects I've contributed to, with one fix from each.
 <sub>Checks and formats PHP code. The formatter no longer deletes some comments ([#3212](https://github.com/carthage-software/mago/pull/3212)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/rsheftel/pandas_market_calendars"><img src="open-source/pandas-market-calendars.webp" width="100%" alt="pandas market calendars"></a><br>
@@ -123,20 +132,11 @@ Projects I've contributed to, with one fix from each.
 <sub>Trading hours of stock exchanges. Korea's late opening days are now right ([#573](https://github.com/rsheftel/pandas_market_calendars/pull/573)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/psf/black"><img src="open-source/black.webp" width="100%" alt="Black"></a><br>
 **[Black](https://github.com/psf/black)** · 1 merged<br>
 <sub>Python code formatter. Its preview style no longer crashes on some f-strings in match statements ([#5956](https://github.com/psf/black/pull/5956)).</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/ast-grep/ast-grep"><img src="open-source/ast-grep.webp" width="100%" alt="ast-grep"></a><br>
-**[ast-grep](https://github.com/ast-grep/ast-grep)** · 1 merged<br>
-<sub>Searches and rewrites code by its structure. A new project's settings now work on other people's computers too ([#3213](https://github.com/ast-grep/ast-grep/pull/3213)).</sub>
 
 </td>
 <td width="33%" valign="top">
@@ -147,9 +147,32 @@ Projects I've contributed to, with one fix from each.
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://github.com/allinurl/goaccess"><img src="open-source/goaccess.webp" width="100%" alt="GoAccess"></a><br>
+**[GoAccess](https://github.com/allinurl/goaccess)** · 1 merged<br>
+<sub>Reads web server logs in the terminal. Requests that an AWS load balancer turned away with 463 or 464 are now counted ([#3022](https://github.com/allinurl/goaccess/pull/3022)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/o2sh/onefetch"><img src="open-source/onefetch.webp" width="100%" alt="onefetch"></a><br>
+**[onefetch](https://github.com/o2sh/onefetch)** · 1 merged<br>
+<sub>Sums up a Git project in the terminal. Changes no longer drop out of its Pending line once they are staged ([#1995](https://github.com/o2sh/onefetch/pull/1995)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/python-visualization/folium"><img src="open-source/folium.webp" width="100%" alt="folium"></a><br>
+**[folium](https://github.com/python-visualization/folium)** · 1 merged<br>
+<sub>Interactive maps in Python. Maps save again when a style uses numpy numbers ([#2459](https://github.com/python-visualization/folium/pull/2459)).</sub>
+
+</td>
+</tr>
 </table>
 
-Also merged: [folium](https://github.com/python-visualization/folium) (1), [docmd](https://github.com/docmd-io/docmd) (1).
+Also merged: [docmd](https://github.com/docmd-io/docmd) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 

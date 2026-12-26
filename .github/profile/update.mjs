@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 
 const { user, landedInAnotherPull, tiles } = JSON.parse(readFileSync(new URL("projects.json", import.meta.url)));
 const root = new URL("../../", import.meta.url);
-const MOST_TILES = 12;
+const MOST_TILES = 15;
 
 async function mergedPulls() {
   const query = encodeURIComponent(`is:pr is:merged is:public author:${user} -user:${user}`);
