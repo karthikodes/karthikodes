@@ -66,7 +66,7 @@ Projects I've contributed to, with one fix from each.
 <td width="33%" valign="top">
 
 <a href="https://github.com/saadkamal/opensky"><img src="open-source/opensky.webp" width="100%" alt="Opensky"></a><br>
-**[Opensky](https://github.com/saadkamal/opensky)** · 6 merged<br>
+**[Opensky](https://github.com/saadkamal/opensky)** · 7 merged<br>
 <sub>Voice control for your desktop. It opens Movies on a Mac instead of a missing Videos folder ([#558](https://github.com/saadkamal/opensky/pull/558), [#563](https://github.com/saadkamal/opensky/pull/563)).</sub>
 
 </td>
