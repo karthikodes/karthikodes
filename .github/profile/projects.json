@@ -125,6 +125,15 @@
       ]
     },
     {
+      "repo": "webpro-nl/knip",
+      "name": "Knip",
+      "picture": "knip",
+      "text": "Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused",
+      "pulls": [
+        2712
+      ]
+    },
+    {
       "repo": "rvben/rumdl",
       "name": "rumdl",
       "picture": "rumdl",

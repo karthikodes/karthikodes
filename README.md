@@ -141,13 +141,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/docmd-io/docmd"><img src="open-source/docmd.webp" width="100%" alt="docmd"></a><br>
+**[docmd](https://github.com/docmd-io/docmd)** · 2 merged<br>
+<sub>Turns Markdown into a docs site. Working links are no longer reported as broken ([#331](https://github.com/docmd-io/docmd/pull/331)).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
 <a href="https://github.com/rsheftel/pandas_market_calendars"><img src="open-source/pandas-market-calendars.webp" width="100%" alt="pandas market calendars"></a><br>
 **[pandas market calendars](https://github.com/rsheftel/pandas_market_calendars)** · 2 merged<br>
 <sub>Trading hours of stock exchanges. Korea's late opening days are now right ([#573](https://github.com/rsheftel/pandas_market_calendars/pull/573)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/psf/black"><img src="open-source/black.webp" width="100%" alt="Black"></a><br>
@@ -162,6 +169,8 @@ Projects I've contributed to, with one fix from each.
 <sub>Reads web server logs in the terminal. Requests that an AWS load balancer turned away with 463 or 464 are now counted ([#3022](https://github.com/allinurl/goaccess/pull/3022)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/opengeos/GeoLibre"><img src="open-source/geolibre.webp" width="100%" alt="GeoLibre"></a><br>
@@ -169,8 +178,13 @@ Projects I've contributed to, with one fix from each.
 <sub>Maps and geodata in the browser. Cities with negative coordinates no longer go missing after a CSV export ([#4341](https://github.com/opengeos/GeoLibre/pull/4341)).</sub>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+
+<a href="https://github.com/webpro-nl/knip"><img src="open-source/knip.webp" width="100%" alt="Knip"></a><br>
+**[Knip](https://github.com/webpro-nl/knip)** · 1 merged<br>
+<sub>Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused ([#2712](https://github.com/webpro-nl/knip/pull/2712)).</sub>
+
+</td>
 <td width="33%" valign="top">
 
 <a href="https://github.com/rvben/rumdl"><img src="open-source/rumdl.webp" width="100%" alt="rumdl"></a><br>
@@ -178,24 +192,10 @@ Projects I've contributed to, with one fix from each.
 <sub>Checks and tidies Markdown files. A trailing comma no longer turns your settings off ([#1146](https://github.com/rvben/rumdl/pull/1146)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/unovue/reka-ui"><img src="open-source/reka-ui.webp" width="100%" alt="Reka UI"></a><br>
-**[Reka UI](https://github.com/unovue/reka-ui)** · 1 merged<br>
-<sub>Accessible building blocks for Vue apps. The arrow keys now work in its date picker even when today can't be picked ([#3695](https://github.com/unovue/reka-ui/pull/3695)).</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/jimp-dev/jimp"><img src="open-source/jimp.webp" width="100%" alt="Jimp"></a><br>
-**[Jimp](https://github.com/jimp-dev/jimp)** · 1 merged<br>
-<sub>Edits pictures from JavaScript. See-through colors written the modern way are no longer painted solid ([#1610](https://github.com/jimp-dev/jimp/pull/1610)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [folium](https://github.com/python-visualization/folium) (1), [docmd](https://github.com/docmd-io/docmd) (1).
+Also merged: [folium](https://github.com/python-visualization/folium) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Jimp](https://github.com/jimp-dev/jimp) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
