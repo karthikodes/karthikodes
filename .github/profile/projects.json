@@ -25,6 +25,11 @@
       "repo": "saadkamal/opensky",
       "pull": 807,
       "date": "2026-12-25T21:41:03Z"
+    },
+    {
+      "repo": "saadkamal/opensky",
+      "pull": 845,
+      "date": "2026-12-26T09:56:44Z"
     }
   ],
   "tiles": [
@@ -117,6 +122,24 @@
       "text": "Maps and geodata in the browser. Cities with negative coordinates no longer go missing after a CSV export",
       "pulls": [
         4341
+      ]
+    },
+    {
+      "repo": "unovue/reka-ui",
+      "name": "Reka UI",
+      "picture": "reka-ui",
+      "text": "Accessible building blocks for Vue apps. The arrow keys now work in its date picker even when today can't be picked",
+      "pulls": [
+        3695
+      ]
+    },
+    {
+      "repo": "jimp-dev/jimp",
+      "name": "Jimp",
+      "picture": "jimp",
+      "text": "Edits pictures from JavaScript. See-through colors written the modern way are no longer painted solid",
+      "pulls": [
+        1610
       ]
     },
     {

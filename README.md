@@ -66,7 +66,7 @@ Projects I've contributed to, with one fix from each.
 <td width="33%" valign="top">
 
 <a href="https://github.com/saadkamal/opensky"><img src="open-source/opensky.webp" width="100%" alt="Opensky"></a><br>
-**[Opensky](https://github.com/saadkamal/opensky)** · 7 merged<br>
+**[Opensky](https://github.com/saadkamal/opensky)** · 8 merged<br>
 <sub>Voice control for your desktop. It opens Movies on a Mac instead of a missing Videos folder ([#558](https://github.com/saadkamal/opensky/pull/558), [#563](https://github.com/saadkamal/opensky/pull/563)).</sub>
 
 </td>
@@ -104,11 +104,27 @@ Projects I've contributed to, with one fix from each.
 <tr>
 <td width="33%" valign="top">
 
+<a href="https://github.com/onevcat/Kingfisher"><img src="open-source/kingfisher.webp" width="100%" alt="Kingfisher"></a><br>
+**[Kingfisher](https://github.com/onevcat/Kingfisher)** · 2 merged<br>
+<sub>Loads and stores pictures in iPhone and Mac apps. Some pictures with round corners no longer download again after a restart ([#2683](https://github.com/onevcat/Kingfisher/pull/2683)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/o2sh/onefetch"><img src="open-source/onefetch.webp" width="100%" alt="onefetch"></a><br>
+**[onefetch](https://github.com/o2sh/onefetch)** · 2 merged<br>
+<sub>Sums up a Git project in the terminal. Changes no longer drop out of its Pending line once they are staged ([#1995](https://github.com/o2sh/onefetch/pull/1995)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/steipete/CodexBar"><img src="open-source/codexbar.webp" width="100%" alt="CodexBar"></a><br>
 **[CodexBar](https://github.com/steipete/CodexBar)** · 2 merged<br>
 <sub>AI coding limits in the Mac menu bar. Updates older than a day now show their date ([#5831](https://github.com/steipete/CodexBar/pull/5831)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/katspaugh/wavesurfer.js"><img src="open-source/wavesurfer.webp" width="100%" alt="wavesurfer"></a><br>
@@ -123,8 +139,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Checks and formats PHP code. The formatter no longer deletes some comments ([#3212](https://github.com/carthage-software/mago/pull/3212)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/rsheftel/pandas_market_calendars"><img src="open-source/pandas-market-calendars.webp" width="100%" alt="pandas market calendars"></a><br>
@@ -132,6 +146,8 @@ Projects I've contributed to, with one fix from each.
 <sub>Trading hours of stock exchanges. Korea's late opening days are now right ([#573](https://github.com/rsheftel/pandas_market_calendars/pull/573)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/psf/black"><img src="open-source/black.webp" width="100%" alt="Black"></a><br>
@@ -139,15 +155,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Python code formatter. Its preview style no longer crashes on some f-strings in match statements ([#5956](https://github.com/psf/black/pull/5956)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/onevcat/Kingfisher"><img src="open-source/kingfisher.webp" width="100%" alt="Kingfisher"></a><br>
-**[Kingfisher](https://github.com/onevcat/Kingfisher)** · 1 merged<br>
-<sub>Loads and stores pictures in iPhone and Mac apps. Some pictures with round corners no longer download again after a restart ([#2683](https://github.com/onevcat/Kingfisher/pull/2683)).</sub>
-
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/allinurl/goaccess"><img src="open-source/goaccess.webp" width="100%" alt="GoAccess"></a><br>
@@ -162,17 +169,33 @@ Projects I've contributed to, with one fix from each.
 <sub>Maps and geodata in the browser. Cities with negative coordinates no longer go missing after a CSV export ([#4341](https://github.com/opengeos/GeoLibre/pull/4341)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
-<a href="https://github.com/o2sh/onefetch"><img src="open-source/onefetch.webp" width="100%" alt="onefetch"></a><br>
-**[onefetch](https://github.com/o2sh/onefetch)** · 1 merged<br>
-<sub>Sums up a Git project in the terminal. Changes no longer drop out of its Pending line once they are staged ([#1995](https://github.com/o2sh/onefetch/pull/1995)).</sub>
+<a href="https://github.com/unovue/reka-ui"><img src="open-source/reka-ui.webp" width="100%" alt="Reka UI"></a><br>
+**[Reka UI](https://github.com/unovue/reka-ui)** · 1 merged<br>
+<sub>Accessible building blocks for Vue apps. The arrow keys now work in its date picker even when today can't be picked ([#3695](https://github.com/unovue/reka-ui/pull/3695)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/jimp-dev/jimp"><img src="open-source/jimp.webp" width="100%" alt="Jimp"></a><br>
+**[Jimp](https://github.com/jimp-dev/jimp)** · 1 merged<br>
+<sub>Edits pictures from JavaScript. See-through colors written the modern way are no longer painted solid ([#1610](https://github.com/jimp-dev/jimp/pull/1610)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/python-visualization/folium"><img src="open-source/folium.webp" width="100%" alt="folium"></a><br>
+**[folium](https://github.com/python-visualization/folium)** · 1 merged<br>
+<sub>Interactive maps in Python. Maps save again when a style uses numpy numbers ([#2459](https://github.com/python-visualization/folium/pull/2459)).</sub>
 
 </td>
 </tr>
 </table>
 
-Also merged: [folium](https://github.com/python-visualization/folium) (1), [docmd](https://github.com/docmd-io/docmd) (1).
+Also merged: [docmd](https://github.com/docmd-io/docmd) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
