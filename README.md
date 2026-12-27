@@ -173,6 +173,13 @@ Projects I've contributed to, with one fix from each.
 <tr>
 <td width="33%" valign="top">
 
+<a href="https://github.com/rvben/rumdl"><img src="open-source/rumdl.webp" width="100%" alt="rumdl"></a><br>
+**[rumdl](https://github.com/rvben/rumdl)** · 1 merged<br>
+<sub>Checks and tidies Markdown files. A trailing comma no longer turns your settings off ([#1146](https://github.com/rvben/rumdl/pull/1146)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/unovue/reka-ui"><img src="open-source/reka-ui.webp" width="100%" alt="Reka UI"></a><br>
 **[Reka UI](https://github.com/unovue/reka-ui)** · 1 merged<br>
 <sub>Accessible building blocks for Vue apps. The arrow keys now work in its date picker even when today can't be picked ([#3695](https://github.com/unovue/reka-ui/pull/3695)).</sub>
@@ -185,17 +192,10 @@ Projects I've contributed to, with one fix from each.
 <sub>Edits pictures from JavaScript. See-through colors written the modern way are no longer painted solid ([#1610](https://github.com/jimp-dev/jimp/pull/1610)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/python-visualization/folium"><img src="open-source/folium.webp" width="100%" alt="folium"></a><br>
-**[folium](https://github.com/python-visualization/folium)** · 1 merged<br>
-<sub>Interactive maps in Python. Maps save again when a style uses numpy numbers ([#2459](https://github.com/python-visualization/folium/pull/2459)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [docmd](https://github.com/docmd-io/docmd) (1), [rumdl](https://github.com/rvben/rumdl) (1).
+Also merged: [folium](https://github.com/python-visualization/folium) (1), [docmd](https://github.com/docmd-io/docmd) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 

@@ -125,6 +125,15 @@
       ]
     },
     {
+      "repo": "rvben/rumdl",
+      "name": "rumdl",
+      "picture": "rumdl",
+      "text": "Checks and tidies Markdown files. A trailing comma no longer turns your settings off",
+      "pulls": [
+        1146
+      ]
+    },
+    {
       "repo": "unovue/reka-ui",
       "name": "Reka UI",
       "picture": "reka-ui",
