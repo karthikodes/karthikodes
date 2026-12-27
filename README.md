@@ -195,7 +195,7 @@ Projects I've contributed to, with one fix from each.
 </tr>
 </table>
 
-Also merged: [docmd](https://github.com/docmd-io/docmd) (1).
+Also merged: [docmd](https://github.com/docmd-io/docmd) (1), [rumdl](https://github.com/rvben/rumdl) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
