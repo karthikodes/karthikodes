@@ -195,7 +195,7 @@ Projects I've contributed to, with one fix from each.
 </tr>
 </table>
 
-Also merged: [folium](https://github.com/python-visualization/folium) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Jimp](https://github.com/jimp-dev/jimp) (1).
+Also merged: [folium](https://github.com/python-visualization/folium) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Jimp](https://github.com/jimp-dev/jimp) (1), [Bash-it](https://github.com/Bash-it/bash-it) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 

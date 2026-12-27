@@ -143,6 +143,15 @@
       ]
     },
     {
+      "repo": "Bash-it/bash-it",
+      "name": "Bash-it",
+      "picture": "bash-it",
+      "text": "Add-ons and themes for the Bash terminal. Its search now marks every add-on that is turned on, not only aliases",
+      "pulls": [
+        2439
+      ]
+    },
+    {
       "repo": "unovue/reka-ui",
       "name": "Reka UI",
       "picture": "reka-ui",
