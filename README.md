@@ -82,7 +82,7 @@ Projects I've contributed to, with one fix from each.
 <td width="33%" valign="top">
 
 <a href="https://github.com/nicolargo/glances"><img src="open-source/glances.webp" width="100%" alt="Glances"></a><br>
-**[Glances](https://github.com/nicolargo/glances)** · 4 merged<br>
+**[Glances](https://github.com/nicolargo/glances)** · 5 merged<br>
 <sub>System monitor for the terminal. Docker disk use now counts every disk ([#4000](https://github.com/nicolargo/glances/pull/4000)).</sub>
 
 </td>
