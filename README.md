@@ -127,11 +127,27 @@ Projects I've contributed to, with one fix from each.
 <tr>
 <td width="33%" valign="top">
 
+<a href="https://github.com/allinurl/goaccess"><img src="open-source/goaccess.webp" width="100%" alt="GoAccess"></a><br>
+**[GoAccess](https://github.com/allinurl/goaccess)** · 2 merged<br>
+<sub>Reads web server logs in the terminal. Requests that an AWS load balancer turned away with 463 or 464 are now counted ([#3022](https://github.com/allinurl/goaccess/pull/3022)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/rvben/rumdl"><img src="open-source/rumdl.webp" width="100%" alt="rumdl"></a><br>
+**[rumdl](https://github.com/rvben/rumdl)** · 2 merged<br>
+<sub>Checks and tidies Markdown files. A trailing comma no longer turns your settings off ([#1146](https://github.com/rvben/rumdl/pull/1146)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/o2sh/onefetch"><img src="open-source/onefetch.webp" width="100%" alt="onefetch"></a><br>
 **[onefetch](https://github.com/o2sh/onefetch)** · 2 merged<br>
 <sub>Sums up a Git project in the terminal. Changes no longer drop out of its Pending line once they are staged ([#1995](https://github.com/o2sh/onefetch/pull/1995)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/steipete/CodexBar"><img src="open-source/codexbar.webp" width="100%" alt="CodexBar"></a><br>
@@ -146,8 +162,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Audio waveform player. The cursor goes back to the start when a new track loads ([#4500](https://github.com/katspaugh/wavesurfer.js/pull/4500)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/carthage-software/mago"><img src="open-source/mago.webp" width="100%" alt="Mago"></a><br>
@@ -155,6 +169,8 @@ Projects I've contributed to, with one fix from each.
 <sub>Checks and formats PHP code. The formatter no longer deletes some comments ([#3212](https://github.com/carthage-software/mago/pull/3212)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/docmd-io/docmd"><img src="open-source/docmd.webp" width="100%" alt="docmd"></a><br>
@@ -169,8 +185,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Python code formatter. Its preview style no longer crashes on some f-strings in match statements ([#5956](https://github.com/psf/black/pull/5956)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/slidevjs/slidev"><img src="open-source/slidev.webp" width="100%" alt="Slidev"></a><br>
@@ -178,24 +192,10 @@ Projects I've contributed to, with one fix from each.
 <sub>Slides for developers, written in Markdown. A deck with a number as its title, like 2024, now starts ([#3047](https://github.com/slidevjs/slidev/pull/3047)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/allinurl/goaccess"><img src="open-source/goaccess.webp" width="100%" alt="GoAccess"></a><br>
-**[GoAccess](https://github.com/allinurl/goaccess)** · 1 merged<br>
-<sub>Reads web server logs in the terminal. Requests that an AWS load balancer turned away with 463 or 464 are now counted ([#3022](https://github.com/allinurl/goaccess/pull/3022)).</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/webpro-nl/knip"><img src="open-source/knip.webp" width="100%" alt="Knip"></a><br>
-**[Knip](https://github.com/webpro-nl/knip)** · 1 merged<br>
-<sub>Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused ([#2712](https://github.com/webpro-nl/knip/pull/2712)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [folium](https://github.com/python-visualization/folium) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Jimp](https://github.com/jimp-dev/jimp) (1), [rumdl](https://github.com/rvben/rumdl) (1), [Bash-it](https://github.com/Bash-it/bash-it) (1).
+Also merged: [folium](https://github.com/python-visualization/folium) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Jimp](https://github.com/jimp-dev/jimp) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Bash-it](https://github.com/Bash-it/bash-it) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
