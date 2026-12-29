@@ -173,6 +173,13 @@ Projects I've contributed to, with one fix from each.
 <tr>
 <td width="33%" valign="top">
 
+<a href="https://github.com/python-visualization/folium"><img src="open-source/folium.webp" width="100%" alt="folium"></a><br>
+**[folium](https://github.com/python-visualization/folium)** · 2 merged<br>
+<sub>Interactive maps in Python. Maps save again when a style uses numpy numbers ([#2459](https://github.com/python-visualization/folium/pull/2459)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/docmd-io/docmd"><img src="open-source/docmd.webp" width="100%" alt="docmd"></a><br>
 **[docmd](https://github.com/docmd-io/docmd)** · 2 merged<br>
 <sub>Turns Markdown into a docs site. Working links are no longer reported as broken ([#331](https://github.com/docmd-io/docmd/pull/331)).</sub>
@@ -185,17 +192,10 @@ Projects I've contributed to, with one fix from each.
 <sub>Python code formatter. Its preview style no longer crashes on some f-strings in match statements ([#5956](https://github.com/psf/black/pull/5956)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/slidevjs/slidev"><img src="open-source/slidev.webp" width="100%" alt="Slidev"></a><br>
-**[Slidev](https://github.com/slidevjs/slidev)** · 1 merged<br>
-<sub>Slides for developers, written in Markdown. A deck with a number as its title, like 2024, now starts ([#3047](https://github.com/slidevjs/slidev/pull/3047)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [folium](https://github.com/python-visualization/folium) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Jimp](https://github.com/jimp-dev/jimp) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Bash-it](https://github.com/Bash-it/bash-it) (1).
+Also merged: [Reka UI](https://github.com/unovue/reka-ui) (1), [Jimp](https://github.com/jimp-dev/jimp) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Bash-it](https://github.com/Bash-it/bash-it) (1), [Slidev](https://github.com/slidevjs/slidev) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
