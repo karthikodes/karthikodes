@@ -89,6 +89,15 @@
       ]
     },
     {
+      "repo": "slidevjs/slidev",
+      "name": "Slidev",
+      "picture": "slidev",
+      "text": "Slides for developers, written in Markdown. A deck with a number as its title, like 2024, now starts",
+      "pulls": [
+        3047
+      ]
+    },
+    {
       "repo": "ast-grep/ast-grep",
       "name": "ast-grep",
       "picture": "ast-grep",

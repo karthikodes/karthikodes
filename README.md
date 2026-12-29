@@ -73,7 +73,7 @@ Projects I've contributed to, with one fix from each.
 <td width="33%" valign="top">
 
 <a href="https://github.com/tw93/Mole"><img src="open-source/mole.webp" width="100%" alt="Mole"></a><br>
-**[Mole](https://github.com/tw93/Mole)** · 4 merged<br>
+**[Mole](https://github.com/tw93/Mole)** · 5 merged<br>
 <sub>Mac cleaner. It catches runaway apps on Macs with over 400 processes ([#2668](https://github.com/tw93/Mole/pull/2668)).</sub>
 
 </td>
@@ -173,6 +173,13 @@ Projects I've contributed to, with one fix from each.
 <tr>
 <td width="33%" valign="top">
 
+<a href="https://github.com/slidevjs/slidev"><img src="open-source/slidev.webp" width="100%" alt="Slidev"></a><br>
+**[Slidev](https://github.com/slidevjs/slidev)** · 1 merged<br>
+<sub>Slides for developers, written in Markdown. A deck with a number as its title, like 2024, now starts ([#3047](https://github.com/slidevjs/slidev/pull/3047)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/allinurl/goaccess"><img src="open-source/goaccess.webp" width="100%" alt="GoAccess"></a><br>
 **[GoAccess](https://github.com/allinurl/goaccess)** · 1 merged<br>
 <sub>Reads web server logs in the terminal. Requests that an AWS load balancer turned away with 463 or 464 are now counted ([#3022](https://github.com/allinurl/goaccess/pull/3022)).</sub>
@@ -185,17 +192,10 @@ Projects I've contributed to, with one fix from each.
 <sub>Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused ([#2712](https://github.com/webpro-nl/knip/pull/2712)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/rvben/rumdl"><img src="open-source/rumdl.webp" width="100%" alt="rumdl"></a><br>
-**[rumdl](https://github.com/rvben/rumdl)** · 1 merged<br>
-<sub>Checks and tidies Markdown files. A trailing comma no longer turns your settings off ([#1146](https://github.com/rvben/rumdl/pull/1146)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [folium](https://github.com/python-visualization/folium) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Jimp](https://github.com/jimp-dev/jimp) (1), [Bash-it](https://github.com/Bash-it/bash-it) (1).
+Also merged: [folium](https://github.com/python-visualization/folium) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Jimp](https://github.com/jimp-dev/jimp) (1), [rumdl](https://github.com/rvben/rumdl) (1), [Bash-it](https://github.com/Bash-it/bash-it) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
