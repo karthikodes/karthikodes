@@ -95,13 +95,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/onevcat/Kingfisher"><img src="open-source/kingfisher.webp" width="100%" alt="Kingfisher"></a><br>
+**[Kingfisher](https://github.com/onevcat/Kingfisher)** · 3 merged<br>
+<sub>Loads and stores pictures in iPhone and Mac apps. Some pictures with round corners no longer download again after a restart ([#2683](https://github.com/onevcat/Kingfisher/pull/2683)).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
 <a href="https://github.com/opengeos/GeoLibre"><img src="open-source/geolibre.webp" width="100%" alt="GeoLibre"></a><br>
 **[GeoLibre](https://github.com/opengeos/GeoLibre)** · 3 merged<br>
 <sub>Maps and geodata in the browser. Cities with negative coordinates no longer go missing after a CSV export ([#4341](https://github.com/opengeos/GeoLibre/pull/4341)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/rsheftel/pandas_market_calendars"><img src="open-source/pandas-market-calendars.webp" width="100%" alt="pandas market calendars"></a><br>
@@ -114,13 +121,6 @@ Projects I've contributed to, with one fix from each.
 <a href="https://github.com/ast-grep/ast-grep"><img src="open-source/ast-grep.webp" width="100%" alt="ast-grep"></a><br>
 **[ast-grep](https://github.com/ast-grep/ast-grep)** · 2 merged<br>
 <sub>Searches and rewrites code by its structure. In a Vue or HTML file it now saves the changes to every script, not only the last one ([#3218](https://github.com/ast-grep/ast-grep/pull/3218)).</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/onevcat/Kingfisher"><img src="open-source/kingfisher.webp" width="100%" alt="Kingfisher"></a><br>
-**[Kingfisher](https://github.com/onevcat/Kingfisher)** · 2 merged<br>
-<sub>Loads and stores pictures in iPhone and Mac apps. Some pictures with round corners no longer download again after a restart ([#2683](https://github.com/onevcat/Kingfisher/pull/2683)).</sub>
 
 </td>
 </tr>
@@ -195,7 +195,7 @@ Projects I've contributed to, with one fix from each.
 </tr>
 </table>
 
-Also merged: [Black](https://github.com/psf/black) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Bash-it](https://github.com/Bash-it/bash-it) (1), [Slidev](https://github.com/slidevjs/slidev) (1).
+Also merged: [Black](https://github.com/psf/black) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Bash-it](https://github.com/Bash-it/bash-it) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 

@@ -89,6 +89,15 @@
       ]
     },
     {
+      "repo": "browserslist/browserslist",
+      "name": "Browserslist",
+      "picture": "browserslist",
+      "text": "Tells web tools which browsers to support. The same date now gives the same browsers in every time zone",
+      "pulls": [
+        999
+      ]
+    },
+    {
       "repo": "slidevjs/slidev",
       "name": "Slidev",
       "picture": "slidev",
