@@ -125,6 +125,15 @@
       ]
     },
     {
+      "repo": "gyscos/cursive",
+      "name": "Cursive",
+      "picture": "cursive",
+      "text": "Windows and menus inside a terminal, for Rust programs. The Tab key now skips buttons that are turned off",
+      "pulls": [
+        939
+      ]
+    },
+    {
       "repo": "slidevjs/slidev",
       "name": "Slidev",
       "picture": "slidev",
