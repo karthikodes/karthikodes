@@ -141,13 +141,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/jimp-dev/jimp"><img src="open-source/jimp.webp" width="100%" alt="Jimp"></a><br>
+**[Jimp](https://github.com/jimp-dev/jimp)** · 2 merged<br>
+<sub>Edits pictures from JavaScript. See-through colors written the modern way are no longer painted solid ([#1610](https://github.com/jimp-dev/jimp/pull/1610)).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
 <a href="https://github.com/o2sh/onefetch"><img src="open-source/onefetch.webp" width="100%" alt="onefetch"></a><br>
 **[onefetch](https://github.com/o2sh/onefetch)** · 2 merged<br>
 <sub>Sums up a Git project in the terminal. Changes no longer drop out of its Pending line once they are staged ([#1995](https://github.com/o2sh/onefetch/pull/1995)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/steipete/CodexBar"><img src="open-source/codexbar.webp" width="100%" alt="CodexBar"></a><br>
@@ -162,6 +169,8 @@ Projects I've contributed to, with one fix from each.
 <sub>Audio waveform player. The cursor goes back to the start when a new track loads ([#4500](https://github.com/katspaugh/wavesurfer.js/pull/4500)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/carthage-software/mago"><img src="open-source/mago.webp" width="100%" alt="Mago"></a><br>
@@ -169,8 +178,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Checks and formats PHP code. The formatter no longer deletes some comments ([#3212](https://github.com/carthage-software/mago/pull/3212)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/python-visualization/folium"><img src="open-source/folium.webp" width="100%" alt="folium"></a><br>
@@ -185,17 +192,10 @@ Projects I've contributed to, with one fix from each.
 <sub>Turns Markdown into a docs site. Working links are no longer reported as broken ([#331](https://github.com/docmd-io/docmd/pull/331)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/psf/black"><img src="open-source/black.webp" width="100%" alt="Black"></a><br>
-**[Black](https://github.com/psf/black)** · 1 merged<br>
-<sub>Python code formatter. Its preview style no longer crashes on some f-strings in match statements ([#5956](https://github.com/psf/black/pull/5956)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [Reka UI](https://github.com/unovue/reka-ui) (1), [Jimp](https://github.com/jimp-dev/jimp) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Bash-it](https://github.com/Bash-it/bash-it) (1), [Slidev](https://github.com/slidevjs/slidev) (1).
+Also merged: [Black](https://github.com/psf/black) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Bash-it](https://github.com/Bash-it/bash-it) (1), [Slidev](https://github.com/slidevjs/slidev) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
