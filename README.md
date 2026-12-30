@@ -195,7 +195,7 @@ Projects I've contributed to, with one fix from each.
 </tr>
 </table>
 
-Also merged: [docmd](https://github.com/docmd-io/docmd) (2), [Black](https://github.com/psf/black) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1).
+Also merged: [docmd](https://github.com/docmd-io/docmd) (2), [Black](https://github.com/psf/black) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 

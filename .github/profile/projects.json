@@ -116,6 +116,15 @@
       ]
     },
     {
+      "repo": "redis-rs/redis-rs",
+      "name": "redis-rs",
+      "picture": "redis-rs",
+      "text": "The Redis database for Rust programs. A failed step no longer cancels the one after it",
+      "pulls": [
+        2791
+      ]
+    },
+    {
       "repo": "slidevjs/slidev",
       "name": "Slidev",
       "picture": "slidev",
