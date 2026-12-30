@@ -150,6 +150,13 @@ Projects I've contributed to, with one fix from each.
 <tr>
 <td width="33%" valign="top">
 
+<a href="https://github.com/unovue/reka-ui"><img src="open-source/reka-ui.webp" width="100%" alt="Reka UI"></a><br>
+**[Reka UI](https://github.com/unovue/reka-ui)** · 2 merged<br>
+<sub>Accessible building blocks for Vue apps. The arrow keys now work in its date picker even when today can't be picked ([#3695](https://github.com/unovue/reka-ui/pull/3695)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/jimp-dev/jimp"><img src="open-source/jimp.webp" width="100%" alt="Jimp"></a><br>
 **[Jimp](https://github.com/jimp-dev/jimp)** · 2 merged<br>
 <sub>Edits pictures from JavaScript. See-through colors written the modern way are no longer painted solid ([#1610](https://github.com/jimp-dev/jimp/pull/1610)).</sub>
@@ -162,6 +169,8 @@ Projects I've contributed to, with one fix from each.
 <sub>Sums up a Git project in the terminal. Changes no longer drop out of its Pending line once they are staged ([#1995](https://github.com/o2sh/onefetch/pull/1995)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/steipete/CodexBar"><img src="open-source/codexbar.webp" width="100%" alt="CodexBar"></a><br>
@@ -169,8 +178,6 @@ Projects I've contributed to, with one fix from each.
 <sub>AI coding limits in the Mac menu bar. Updates older than a day now show their date ([#5831](https://github.com/steipete/CodexBar/pull/5831)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/katspaugh/wavesurfer.js"><img src="open-source/wavesurfer.webp" width="100%" alt="wavesurfer"></a><br>
@@ -185,17 +192,10 @@ Projects I've contributed to, with one fix from each.
 <sub>Checks and formats PHP code. The formatter no longer deletes some comments ([#3212](https://github.com/carthage-software/mago/pull/3212)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/python-visualization/folium"><img src="open-source/folium.webp" width="100%" alt="folium"></a><br>
-**[folium](https://github.com/python-visualization/folium)** · 2 merged<br>
-<sub>Interactive maps in Python. Maps save again when a style uses numpy numbers ([#2459](https://github.com/python-visualization/folium/pull/2459)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [docmd](https://github.com/docmd-io/docmd) (2), [Black](https://github.com/psf/black) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [Cursive](https://github.com/gyscos/cursive) (1).
+Also merged: [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Black](https://github.com/psf/black) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [Cursive](https://github.com/gyscos/cursive) (1), [compromise](https://github.com/spencermountain/compromise) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 

@@ -134,6 +134,15 @@
       ]
     },
     {
+      "repo": "spencermountain/compromise",
+      "name": "compromise",
+      "picture": "compromise",
+      "text": "Understands English text in JavaScript. A search now finds words that stand in different sentences of a paragraph",
+      "pulls": [
+        1473
+      ]
+    },
+    {
       "repo": "slidevjs/slidev",
       "name": "Slidev",
       "picture": "slidev",
