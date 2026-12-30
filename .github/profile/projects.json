@@ -98,6 +98,15 @@
       ]
     },
     {
+      "repo": "withastro/starlight",
+      "name": "Starlight",
+      "picture": "starlight",
+      "text": "Documentation websites with Astro. Menus stay clean when a folder has a space in its name",
+      "pulls": [
+        4571
+      ]
+    },
+    {
       "repo": "slidevjs/slidev",
       "name": "Slidev",
       "picture": "slidev",
