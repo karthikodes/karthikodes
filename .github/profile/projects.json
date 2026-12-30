@@ -107,6 +107,15 @@
       ]
     },
     {
+      "repo": "hatoo/oha",
+      "name": "oha",
+      "picture": "oha",
+      "text": "Measures how fast a website answers. Its debug mode now stops at the time limit you set",
+      "pulls": [
+        954
+      ]
+    },
+    {
       "repo": "slidevjs/slidev",
       "name": "Slidev",
       "picture": "slidev",

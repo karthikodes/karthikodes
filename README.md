@@ -111,11 +111,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/Bash-it/bash-it"><img src="open-source/bash-it.webp" width="100%" alt="Bash-it"></a><br>
+**[Bash-it](https://github.com/Bash-it/bash-it)** · 3 merged<br>
+<sub>Add-ons and themes for the Bash terminal. Its search now marks every add-on that is turned on, not only aliases ([#2439](https://github.com/Bash-it/bash-it/pull/2439)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/rsheftel/pandas_market_calendars"><img src="open-source/pandas-market-calendars.webp" width="100%" alt="pandas market calendars"></a><br>
 **[pandas market calendars](https://github.com/rsheftel/pandas_market_calendars)** · 3 merged<br>
 <sub>Trading hours of stock exchanges. Korea's late opening days are now right ([#573](https://github.com/rsheftel/pandas_market_calendars/pull/573)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/ast-grep/ast-grep"><img src="open-source/ast-grep.webp" width="100%" alt="ast-grep"></a><br>
@@ -123,8 +132,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Searches and rewrites code by its structure. In a Vue or HTML file it now saves the changes to every script, not only the last one ([#3218](https://github.com/ast-grep/ast-grep/pull/3218)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/allinurl/goaccess"><img src="open-source/goaccess.webp" width="100%" alt="GoAccess"></a><br>
@@ -139,6 +146,8 @@ Projects I've contributed to, with one fix from each.
 <sub>Checks and tidies Markdown files. A trailing comma no longer turns your settings off ([#1146](https://github.com/rvben/rumdl/pull/1146)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/jimp-dev/jimp"><img src="open-source/jimp.webp" width="100%" alt="Jimp"></a><br>
@@ -146,8 +155,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Edits pictures from JavaScript. See-through colors written the modern way are no longer painted solid ([#1610](https://github.com/jimp-dev/jimp/pull/1610)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/o2sh/onefetch"><img src="open-source/onefetch.webp" width="100%" alt="onefetch"></a><br>
@@ -162,6 +169,8 @@ Projects I've contributed to, with one fix from each.
 <sub>AI coding limits in the Mac menu bar. Updates older than a day now show their date ([#5831](https://github.com/steipete/CodexBar/pull/5831)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/katspaugh/wavesurfer.js"><img src="open-source/wavesurfer.webp" width="100%" alt="wavesurfer"></a><br>
@@ -169,8 +178,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Audio waveform player. The cursor goes back to the start when a new track loads ([#4500](https://github.com/katspaugh/wavesurfer.js/pull/4500)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/carthage-software/mago"><img src="open-source/mago.webp" width="100%" alt="Mago"></a><br>
@@ -185,17 +192,10 @@ Projects I've contributed to, with one fix from each.
 <sub>Interactive maps in Python. Maps save again when a style uses numpy numbers ([#2459](https://github.com/python-visualization/folium/pull/2459)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/docmd-io/docmd"><img src="open-source/docmd.webp" width="100%" alt="docmd"></a><br>
-**[docmd](https://github.com/docmd-io/docmd)** · 2 merged<br>
-<sub>Turns Markdown into a docs site. Working links are no longer reported as broken ([#331](https://github.com/docmd-io/docmd/pull/331)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [Black](https://github.com/psf/black) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Bash-it](https://github.com/Bash-it/bash-it) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1).
+Also merged: [docmd](https://github.com/docmd-io/docmd) (2), [Black](https://github.com/psf/black) (1), [Reka UI](https://github.com/unovue/reka-ui) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
