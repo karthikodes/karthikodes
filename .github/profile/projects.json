@@ -260,6 +260,15 @@
       ]
     },
     {
+      "repo": "JerBouma/FinanceToolkit",
+      "name": "FinanceToolkit",
+      "picture": "financetoolkit",
+      "text": "Financial analysis in Python. Portfolio files with tiny prices written with a comma, like 1,2e-08, can now be read",
+      "pulls": [
+        1168
+      ]
+    },
+    {
       "repo": "carthage-software/mago",
       "name": "Mago",
       "picture": "mago",

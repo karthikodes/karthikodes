@@ -195,7 +195,7 @@ Projects I've contributed to, with one fix from each.
 </tr>
 </table>
 
-Also merged: [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Black](https://github.com/psf/black) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [Cursive](https://github.com/gyscos/cursive) (1), [compromise](https://github.com/spencermountain/compromise) (1).
+Also merged: [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Black](https://github.com/psf/black) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [Cursive](https://github.com/gyscos/cursive) (1), [compromise](https://github.com/spencermountain/compromise) (1), [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
