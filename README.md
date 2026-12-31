@@ -88,25 +88,25 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
-<a href="https://github.com/thedotmack/claude-mem"><img src="open-source/claude-mem.webp" width="100%" alt="claude-mem"></a><br>
-**[claude-mem](https://github.com/thedotmack/claude-mem)** · 3 merged<br>
-<sub>Memory for coding agents. It no longer stops saving when your network uses a proxy ([#7967](https://github.com/thedotmack/claude-mem/pull/7967)).</sub>
+<a href="https://github.com/opengeos/GeoLibre"><img src="open-source/geolibre.webp" width="100%" alt="GeoLibre"></a><br>
+**[GeoLibre](https://github.com/opengeos/GeoLibre)** · 4 merged<br>
+<sub>Maps and geodata in the browser. Cities with negative coordinates no longer go missing after a CSV export ([#4341](https://github.com/opengeos/GeoLibre/pull/4341)).</sub>
 
 </td>
 <td width="33%" valign="top">
 
-<a href="https://github.com/onevcat/Kingfisher"><img src="open-source/kingfisher.webp" width="100%" alt="Kingfisher"></a><br>
-**[Kingfisher](https://github.com/onevcat/Kingfisher)** · 3 merged<br>
-<sub>Loads and stores pictures in iPhone and Mac apps. Some pictures with round corners no longer download again after a restart ([#2683](https://github.com/onevcat/Kingfisher/pull/2683)).</sub>
+<a href="https://github.com/thedotmack/claude-mem"><img src="open-source/claude-mem.webp" width="100%" alt="claude-mem"></a><br>
+**[claude-mem](https://github.com/thedotmack/claude-mem)** · 3 merged<br>
+<sub>Memory for coding agents. It no longer stops saving when your network uses a proxy ([#7967](https://github.com/thedotmack/claude-mem/pull/7967)).</sub>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-<a href="https://github.com/opengeos/GeoLibre"><img src="open-source/geolibre.webp" width="100%" alt="GeoLibre"></a><br>
-**[GeoLibre](https://github.com/opengeos/GeoLibre)** · 3 merged<br>
-<sub>Maps and geodata in the browser. Cities with negative coordinates no longer go missing after a CSV export ([#4341](https://github.com/opengeos/GeoLibre/pull/4341)).</sub>
+<a href="https://github.com/onevcat/Kingfisher"><img src="open-source/kingfisher.webp" width="100%" alt="Kingfisher"></a><br>
+**[Kingfisher](https://github.com/onevcat/Kingfisher)** · 3 merged<br>
+<sub>Loads and stores pictures in iPhone and Mac apps. Some pictures with round corners no longer download again after a restart ([#2683](https://github.com/onevcat/Kingfisher/pull/2683)).</sub>
 
 </td>
 <td width="33%" valign="top">
@@ -195,7 +195,7 @@ Projects I've contributed to, with one fix from each.
 </tr>
 </table>
 
-Also merged: [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Black](https://github.com/psf/black) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [Cursive](https://github.com/gyscos/cursive) (1), [compromise](https://github.com/spencermountain/compromise) (1), [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) (1).
+Also merged: [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Black](https://github.com/psf/black) (1), [Knip](https://github.com/webpro-nl/knip) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [Cursive](https://github.com/gyscos/cursive) (1), [compromise](https://github.com/spencermountain/compromise) (1), [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [bpython](https://github.com/bpython/bpython) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 

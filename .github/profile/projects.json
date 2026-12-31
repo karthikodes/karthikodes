@@ -269,6 +269,24 @@
       ]
     },
     {
+      "repo": "js-joda/js-joda",
+      "name": "js-joda",
+      "picture": "js-joda",
+      "text": "Dates and times for JavaScript. The last days of December now get the right week number",
+      "pulls": [
+        883
+      ]
+    },
+    {
+      "repo": "bpython/bpython",
+      "name": "bpython",
+      "picture": "bpython",
+      "text": "A friendlier Python prompt. It now suggests names after an index like cities[-1]",
+      "pulls": [
+        1103
+      ]
+    },
+    {
       "repo": "carthage-software/mago",
       "name": "Mago",
       "picture": "mago",
