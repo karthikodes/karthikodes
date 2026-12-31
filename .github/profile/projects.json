@@ -287,6 +287,24 @@
       ]
     },
     {
+      "repo": "benjamn/recast",
+      "name": "Recast",
+      "picture": "recast",
+      "text": "Changes JavaScript code and keeps its layout. A missing input file no longer counts as success",
+      "pulls": [
+        1617
+      ]
+    },
+    {
+      "repo": "MagicMirrorOrg/MagicMirror",
+      "name": "MagicMirror",
+      "picture": "magicmirror",
+      "text": "A smart display behind a mirror. Canadian forecasts now show tonight's low, not tomorrow's high",
+      "pulls": [
+        4465
+      ]
+    },
+    {
       "repo": "carthage-software/mago",
       "name": "Mago",
       "picture": "mago",
