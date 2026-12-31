@@ -2,7 +2,7 @@
 // Runs every morning in .github/workflows/update.yml. By hand: GITHUB_TOKEN=$(gh auth token) node .github/profile/update.mjs
 import { readFileSync, writeFileSync } from "node:fs";
 
-const { user, landedInAnotherPull, tiles } = JSON.parse(readFileSync(new URL("projects.json", import.meta.url)));
+const { user, landedInAnotherPull, takenBack, tiles } = JSON.parse(readFileSync(new URL("projects.json", import.meta.url)));
 const root = new URL("../../", import.meta.url);
 const MOST_TILES = 18;
 
@@ -103,7 +103,9 @@ ${walls}${lights}
 `;
 }
 
-const pulls = [...await mergedPulls(), ...landedInAnotherPull].sort((a, b) => a.date.localeCompare(b.date));
+// Merged and then reverted by the project, so it does not count.
+const reverted = ({ repo, pull }) => takenBack.some((back) => back.repo === repo && back.pull === pull);
+const pulls = [...(await mergedPulls()).filter((item) => !reverted(item)), ...landedInAnotherPull].sort((a, b) => a.date.localeCompare(b.date));
 const counts = new Map();
 for (const { repo } of pulls) counts.set(repo, (counts.get(repo) ?? 0) + 1);
 

@@ -32,6 +32,7 @@
       "date": "2026-12-26T09:56:44Z"
     }
   ],
+  "takenBack": [{ "repo": "o2sh/onefetch", "pull": 2008 }],
   "tiles": [
     {
       "repo": "ashhart/TensorFold",
