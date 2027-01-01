@@ -95,25 +95,25 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
-<a href="https://github.com/thedotmack/claude-mem"><img src="open-source/claude-mem.webp" width="100%" alt="claude-mem"></a><br>
-**[claude-mem](https://github.com/thedotmack/claude-mem)** · 3 merged<br>
-<sub>Memory for coding agents. It no longer stops saving when your network uses a proxy ([#7967](https://github.com/thedotmack/claude-mem/pull/7967)).</sub>
+<a href="https://github.com/webpro-nl/knip"><img src="open-source/knip.webp" width="100%" alt="Knip"></a><br>
+**[Knip](https://github.com/webpro-nl/knip)** · 4 merged<br>
+<sub>Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused ([#2712](https://github.com/webpro-nl/knip/pull/2712)).</sub>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-<a href="https://github.com/onevcat/Kingfisher"><img src="open-source/kingfisher.webp" width="100%" alt="Kingfisher"></a><br>
-**[Kingfisher](https://github.com/onevcat/Kingfisher)** · 3 merged<br>
-<sub>Loads and stores pictures in iPhone and Mac apps. Some pictures with round corners no longer download again after a restart ([#2683](https://github.com/onevcat/Kingfisher/pull/2683)).</sub>
+<a href="https://github.com/thedotmack/claude-mem"><img src="open-source/claude-mem.webp" width="100%" alt="claude-mem"></a><br>
+**[claude-mem](https://github.com/thedotmack/claude-mem)** · 3 merged<br>
+<sub>Memory for coding agents. It no longer stops saving when your network uses a proxy ([#7967](https://github.com/thedotmack/claude-mem/pull/7967)).</sub>
 
 </td>
 <td width="33%" valign="top">
 
-<a href="https://github.com/webpro-nl/knip"><img src="open-source/knip.webp" width="100%" alt="Knip"></a><br>
-**[Knip](https://github.com/webpro-nl/knip)** · 3 merged<br>
-<sub>Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused ([#2712](https://github.com/webpro-nl/knip/pull/2712)).</sub>
+<a href="https://github.com/onevcat/Kingfisher"><img src="open-source/kingfisher.webp" width="100%" alt="Kingfisher"></a><br>
+**[Kingfisher](https://github.com/onevcat/Kingfisher)** · 3 merged<br>
+<sub>Loads and stores pictures in iPhone and Mac apps. Some pictures with round corners no longer download again after a restart ([#2683](https://github.com/onevcat/Kingfisher/pull/2683)).</sub>
 
 </td>
 <td width="33%" valign="top">
