@@ -66,7 +66,7 @@ Projects I've contributed to, with one fix from each.
 <td width="33%" valign="top">
 
 <a href="https://github.com/opengeos/GeoLibre"><img src="open-source/geolibre.webp" width="100%" alt="GeoLibre"></a><br>
-**[GeoLibre](https://github.com/opengeos/GeoLibre)** · 7 merged<br>
+**[GeoLibre](https://github.com/opengeos/GeoLibre)** · 8 merged<br>
 <sub>Maps and geodata in the browser. Cities with negative coordinates no longer go missing after a CSV export ([#4341](https://github.com/opengeos/GeoLibre/pull/4341)).</sub>
 
 </td>
@@ -95,13 +95,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/JerBouma/FinanceToolkit"><img src="open-source/financetoolkit.webp" width="100%" alt="FinanceToolkit"></a><br>
+**[FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)** · 5 merged<br>
+<sub>Financial analysis in Python. Portfolio files with tiny prices written with a comma, like 1,2e-08, can now be read ([#1168](https://github.com/JerBouma/FinanceToolkit/pull/1168)).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
 <a href="https://github.com/webpro-nl/knip"><img src="open-source/knip.webp" width="100%" alt="Knip"></a><br>
 **[Knip](https://github.com/webpro-nl/knip)** · 4 merged<br>
 <sub>Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused ([#2712](https://github.com/webpro-nl/knip/pull/2712)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/thedotmack/claude-mem"><img src="open-source/claude-mem.webp" width="100%" alt="claude-mem"></a><br>
@@ -116,6 +123,8 @@ Projects I've contributed to, with one fix from each.
 <sub>Loads and stores pictures in iPhone and Mac apps. Some pictures with round corners no longer download again after a restart ([#2683](https://github.com/onevcat/Kingfisher/pull/2683)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/Bash-it/bash-it"><img src="open-source/bash-it.webp" width="100%" alt="Bash-it"></a><br>
@@ -123,20 +132,11 @@ Projects I've contributed to, with one fix from each.
 <sub>Add-ons and themes for the Bash terminal. Its search now marks every add-on that is turned on, not only aliases ([#2439](https://github.com/Bash-it/bash-it/pull/2439)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/o2sh/onefetch"><img src="open-source/onefetch.webp" width="100%" alt="onefetch"></a><br>
 **[onefetch](https://github.com/o2sh/onefetch)** · 3 merged<br>
 <sub>Sums up a Git project in the terminal. Changes no longer drop out of its Pending line once they are staged ([#1995](https://github.com/o2sh/onefetch/pull/1995)).</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/JerBouma/FinanceToolkit"><img src="open-source/financetoolkit.webp" width="100%" alt="FinanceToolkit"></a><br>
-**[FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)** · 3 merged<br>
-<sub>Financial analysis in Python. Portfolio files with tiny prices written with a comma, like 1,2e-08, can now be read ([#1168](https://github.com/JerBouma/FinanceToolkit/pull/1168)).</sub>
 
 </td>
 <td width="33%" valign="top">
