@@ -74,7 +74,7 @@ Projects I've contributed to, with one fix from each.
 
 <a href="https://github.com/webpro-nl/knip"><img src="open-source/knip.webp" width="100%" alt="Knip"></a><br>
 **[Knip](https://github.com/webpro-nl/knip)** · 7 merged<br>
-<sub>Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused ([#2712](https://github.com/webpro-nl/knip/pull/2712)).</sub>
+<sub>Finds unused files in JavaScript projects. After an error, its automatic fix removed all 347 database migrations of a real project in a test. Now it stops ([#2834](https://github.com/webpro-nl/knip/pull/2834)).</sub>
 
 </td>
 </tr>
@@ -118,13 +118,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/mufeedvh/code2prompt"><img src="open-source/code2prompt.webp" width="100%" alt="code2prompt"></a><br>
+**[code2prompt](https://github.com/mufeedvh/code2prompt)** · 4 merged<br>
+<sub>Turns a codebase into one prompt. It now warns you when that prompt contains no files ([#418](https://github.com/mufeedvh/code2prompt/pull/418)).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
 <a href="https://github.com/thedotmack/claude-mem"><img src="open-source/claude-mem.webp" width="100%" alt="claude-mem"></a><br>
 **[claude-mem](https://github.com/thedotmack/claude-mem)** · 3 merged<br>
 <sub>Memory for coding agents. It no longer stops saving when your network uses a proxy ([#7967](https://github.com/thedotmack/claude-mem/pull/7967)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/onevcat/Kingfisher"><img src="open-source/kingfisher.webp" width="100%" alt="Kingfisher"></a><br>
@@ -139,6 +146,8 @@ Projects I've contributed to, with one fix from each.
 <sub>Checks and tidies Markdown files. A trailing comma no longer turns your settings off ([#1146](https://github.com/rvben/rumdl/pull/1146)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/Bash-it/bash-it"><img src="open-source/bash-it.webp" width="100%" alt="Bash-it"></a><br>
@@ -146,8 +155,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Add-ons and themes for the Bash terminal. Its search now marks every add-on that is turned on, not only aliases ([#2439](https://github.com/Bash-it/bash-it/pull/2439)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/o2sh/onefetch"><img src="open-source/onefetch.webp" width="100%" alt="onefetch"></a><br>
@@ -162,6 +169,8 @@ Projects I've contributed to, with one fix from each.
 <sub>Trading hours of stock exchanges. Korea's late opening days are now right ([#573](https://github.com/rsheftel/pandas_market_calendars/pull/573)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/ast-grep/ast-grep"><img src="open-source/ast-grep.webp" width="100%" alt="ast-grep"></a><br>
@@ -169,8 +178,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Searches and rewrites code by its structure. In a Vue or HTML file it now saves the changes to every script, not only the last one ([#3218](https://github.com/ast-grep/ast-grep/pull/3218)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/allinurl/goaccess"><img src="open-source/goaccess.webp" width="100%" alt="GoAccess"></a><br>
@@ -185,17 +192,10 @@ Projects I've contributed to, with one fix from each.
 <sub>Accessible building blocks for Vue apps. The arrow keys now work in its date picker even when today can't be picked ([#3695](https://github.com/unovue/reka-ui/pull/3695)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/jimp-dev/jimp"><img src="open-source/jimp.webp" width="100%" alt="Jimp"></a><br>
-**[Jimp](https://github.com/jimp-dev/jimp)** · 2 merged<br>
-<sub>Edits pictures from JavaScript. See-through colors written the modern way are no longer painted solid ([#1610](https://github.com/jimp-dev/jimp/pull/1610)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [code2prompt](https://github.com/mufeedvh/code2prompt) (4), [CodexBar](https://github.com/steipete/CodexBar) (2), [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Mago](https://github.com/carthage-software/mago) (2), [bpython](https://github.com/bpython/bpython) (2), [Recast](https://github.com/benjamn/recast) (2), [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (2), [Black](https://github.com/psf/black) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [compromise](https://github.com/spencermountain/compromise) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [pikepdf](https://github.com/pikepdf/pikepdf) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1), [learnGitBranching](https://github.com/pcottle/learnGitBranching) (1), [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) (1), [jscpd](https://github.com/kucherenko/jscpd) (1), [Pake](https://github.com/tw93/Pake) (1), [Gladys](https://github.com/GladysAssistant/Gladys) (1), [schemastore](https://github.com/SchemaStore/schemastore) (1).
+Also merged: [CodexBar](https://github.com/steipete/CodexBar) (2), [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Mago](https://github.com/carthage-software/mago) (2), [Jimp](https://github.com/jimp-dev/jimp) (2), [bpython](https://github.com/bpython/bpython) (2), [Recast](https://github.com/benjamn/recast) (2), [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (2), [Black](https://github.com/psf/black) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [compromise](https://github.com/spencermountain/compromise) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [pikepdf](https://github.com/pikepdf/pikepdf) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1), [learnGitBranching](https://github.com/pcottle/learnGitBranching) (1), [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) (1), [jscpd](https://github.com/kucherenko/jscpd) (1), [Pake](https://github.com/tw93/Pake) (1), [Gladys](https://github.com/GladysAssistant/Gladys) (1), [schemastore](https://github.com/SchemaStore/schemastore) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 

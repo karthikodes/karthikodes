@@ -158,9 +158,9 @@
       "repo": "webpro-nl/knip",
       "name": "Knip",
       "picture": "knip",
-      "text": "Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused",
+      "text": "Finds unused files in JavaScript projects. After an error, its automatic fix removed all 347 database migrations of a real project in a test. Now it stops",
       "pulls": [
-        2712
+        2834
       ]
     },
     {
@@ -314,6 +314,15 @@
       "text": "Trading hours of stock exchanges. Korea's late opening days are now right",
       "pulls": [
         573
+      ]
+    },
+    {
+      "repo": "mufeedvh/code2prompt",
+      "name": "code2prompt",
+      "picture": "code2prompt",
+      "text": "Turns a codebase into one prompt. It now warns you when that prompt contains no files",
+      "pulls": [
+        418
       ]
     }
   ]
