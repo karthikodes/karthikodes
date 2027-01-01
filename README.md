@@ -118,13 +118,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/gyscos/cursive"><img src="open-source/cursive.webp" width="100%" alt="Cursive"></a><br>
+**[Cursive](https://github.com/gyscos/cursive)** · 3 merged<br>
+<sub>Windows and menus inside a terminal, for Rust programs. The Tab key now skips buttons that are turned off ([#939](https://github.com/gyscos/cursive/pull/939)).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
 <a href="https://github.com/onevcat/Kingfisher"><img src="open-source/kingfisher.webp" width="100%" alt="Kingfisher"></a><br>
 **[Kingfisher](https://github.com/onevcat/Kingfisher)** · 3 merged<br>
 <sub>Loads and stores pictures in iPhone and Mac apps. Some pictures with round corners no longer download again after a restart ([#2683](https://github.com/onevcat/Kingfisher/pull/2683)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/Bash-it/bash-it"><img src="open-source/bash-it.webp" width="100%" alt="Bash-it"></a><br>
@@ -139,20 +146,13 @@ Projects I've contributed to, with one fix from each.
 <sub>Sums up a Git project in the terminal. Changes no longer drop out of its Pending line once they are staged ([#1995](https://github.com/o2sh/onefetch/pull/1995)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/rsheftel/pandas_market_calendars"><img src="open-source/pandas-market-calendars.webp" width="100%" alt="pandas market calendars"></a><br>
 **[pandas market calendars](https://github.com/rsheftel/pandas_market_calendars)** · 3 merged<br>
 <sub>Trading hours of stock exchanges. Korea's late opening days are now right ([#573](https://github.com/rsheftel/pandas_market_calendars/pull/573)).</sub>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-<a href="https://github.com/gyscos/cursive"><img src="open-source/cursive.webp" width="100%" alt="Cursive"></a><br>
-**[Cursive](https://github.com/gyscos/cursive)** · 2 merged<br>
-<sub>Windows and menus inside a terminal, for Rust programs. The Tab key now skips buttons that are turned off ([#939](https://github.com/gyscos/cursive/pull/939)).</sub>
 
 </td>
 <td width="33%" valign="top">
@@ -195,7 +195,7 @@ Projects I've contributed to, with one fix from each.
 </tr>
 </table>
 
-Also merged: [CodexBar](https://github.com/steipete/CodexBar) (2), [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Mago](https://github.com/carthage-software/mago) (2), [Black](https://github.com/psf/black) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [compromise](https://github.com/spencermountain/compromise) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [bpython](https://github.com/bpython/bpython) (1), [Recast](https://github.com/benjamn/recast) (1), [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (1), [pikepdf](https://github.com/pikepdf/pikepdf) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1), [code2prompt](https://github.com/mufeedvh/code2prompt) (1).
+Also merged: [code2prompt](https://github.com/mufeedvh/code2prompt) (4), [CodexBar](https://github.com/steipete/CodexBar) (2), [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Mago](https://github.com/carthage-software/mago) (2), [Black](https://github.com/psf/black) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [compromise](https://github.com/spencermountain/compromise) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [bpython](https://github.com/bpython/bpython) (1), [Recast](https://github.com/benjamn/recast) (1), [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (1), [pikepdf](https://github.com/pikepdf/pikepdf) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1), [learnGitBranching](https://github.com/pcottle/learnGitBranching) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
