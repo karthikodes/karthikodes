@@ -65,11 +65,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/opengeos/GeoLibre"><img src="open-source/geolibre.webp" width="100%" alt="GeoLibre"></a><br>
+**[GeoLibre](https://github.com/opengeos/GeoLibre)** · 7 merged<br>
+<sub>Maps and geodata in the browser. Cities with negative coordinates no longer go missing after a CSV export ([#4341](https://github.com/opengeos/GeoLibre/pull/4341)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/tw93/Mole"><img src="open-source/mole.webp" width="100%" alt="Mole"></a><br>
 **[Mole](https://github.com/tw93/Mole)** · 6 merged<br>
 <sub>Mac cleaner. It catches runaway apps on Macs with over 400 processes ([#2668](https://github.com/tw93/Mole/pull/2668)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/nicolargo/glances"><img src="open-source/glances.webp" width="100%" alt="Glances"></a><br>
@@ -77,20 +86,11 @@ Projects I've contributed to, with one fix from each.
 <sub>System monitor for the terminal. Docker disk use now counts every disk ([#4000](https://github.com/nicolargo/glances/pull/4000)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/saadkamal/opensky"><img src="open-source/opensky.webp" width="100%" alt="Opensky"></a><br>
 **[Opensky](https://github.com/saadkamal/opensky)** · 5 merged<br>
 <sub>Voice control for your desktop. It now understands Spanish commands written as an exclamation ([#934](https://github.com/saadkamal/opensky/pull/934)).</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/opengeos/GeoLibre"><img src="open-source/geolibre.webp" width="100%" alt="GeoLibre"></a><br>
-**[GeoLibre](https://github.com/opengeos/GeoLibre)** · 5 merged<br>
-<sub>Maps and geodata in the browser. Cities with negative coordinates no longer go missing after a CSV export ([#4341](https://github.com/opengeos/GeoLibre/pull/4341)).</sub>
 
 </td>
 <td width="33%" valign="top">
@@ -134,11 +134,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/JerBouma/FinanceToolkit"><img src="open-source/financetoolkit.webp" width="100%" alt="FinanceToolkit"></a><br>
+**[FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)** · 3 merged<br>
+<sub>Financial analysis in Python. Portfolio files with tiny prices written with a comma, like 1,2e-08, can now be read ([#1168](https://github.com/JerBouma/FinanceToolkit/pull/1168)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/rsheftel/pandas_market_calendars"><img src="open-source/pandas-market-calendars.webp" width="100%" alt="pandas market calendars"></a><br>
 **[pandas market calendars](https://github.com/rsheftel/pandas_market_calendars)** · 3 merged<br>
 <sub>Trading hours of stock exchanges. Korea's late opening days are now right ([#573](https://github.com/rsheftel/pandas_market_calendars/pull/573)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/gyscos/cursive"><img src="open-source/cursive.webp" width="100%" alt="Cursive"></a><br>
@@ -146,8 +155,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Windows and menus inside a terminal, for Rust programs. The Tab key now skips buttons that are turned off ([#939](https://github.com/gyscos/cursive/pull/939)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/ast-grep/ast-grep"><img src="open-source/ast-grep.webp" width="100%" alt="ast-grep"></a><br>
@@ -162,6 +169,8 @@ Projects I've contributed to, with one fix from each.
 <sub>Reads web server logs in the terminal. Requests that an AWS load balancer turned away with 463 or 464 are now counted ([#3022](https://github.com/allinurl/goaccess/pull/3022)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/rvben/rumdl"><img src="open-source/rumdl.webp" width="100%" alt="rumdl"></a><br>
@@ -169,8 +178,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Checks and tidies Markdown files. A trailing comma no longer turns your settings off ([#1146](https://github.com/rvben/rumdl/pull/1146)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/unovue/reka-ui"><img src="open-source/reka-ui.webp" width="100%" alt="Reka UI"></a><br>
@@ -185,17 +192,10 @@ Projects I've contributed to, with one fix from each.
 <sub>Edits pictures from JavaScript. See-through colors written the modern way are no longer painted solid ([#1610](https://github.com/jimp-dev/jimp/pull/1610)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/steipete/CodexBar"><img src="open-source/codexbar.webp" width="100%" alt="CodexBar"></a><br>
-**[CodexBar](https://github.com/steipete/CodexBar)** · 2 merged<br>
-<sub>AI coding limits in the Mac menu bar. Updates older than a day now show their date ([#5831](https://github.com/steipete/CodexBar/pull/5831)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Mago](https://github.com/carthage-software/mago) (2), [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) (2), [Black](https://github.com/psf/black) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [compromise](https://github.com/spencermountain/compromise) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [bpython](https://github.com/bpython/bpython) (1), [Recast](https://github.com/benjamn/recast) (1), [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (1), [pikepdf](https://github.com/pikepdf/pikepdf) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1).
+Also merged: [CodexBar](https://github.com/steipete/CodexBar) (2), [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Mago](https://github.com/carthage-software/mago) (2), [Black](https://github.com/psf/black) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [compromise](https://github.com/spencermountain/compromise) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [bpython](https://github.com/bpython/bpython) (1), [Recast](https://github.com/benjamn/recast) (1), [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (1), [pikepdf](https://github.com/pikepdf/pikepdf) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1), [code2prompt](https://github.com/mufeedvh/code2prompt) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
