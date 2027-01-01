@@ -72,18 +72,18 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
-<a href="https://github.com/saadkamal/opensky"><img src="open-source/opensky.webp" width="100%" alt="Opensky"></a><br>
-**[Opensky](https://github.com/saadkamal/opensky)** · 5 merged<br>
-<sub>Voice control for your desktop. It now understands Spanish commands written as an exclamation ([#934](https://github.com/saadkamal/opensky/pull/934)).</sub>
+<a href="https://github.com/nicolargo/glances"><img src="open-source/glances.webp" width="100%" alt="Glances"></a><br>
+**[Glances](https://github.com/nicolargo/glances)** · 6 merged<br>
+<sub>System monitor for the terminal. Docker disk use now counts every disk ([#4000](https://github.com/nicolargo/glances/pull/4000)).</sub>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-<a href="https://github.com/nicolargo/glances"><img src="open-source/glances.webp" width="100%" alt="Glances"></a><br>
-**[Glances](https://github.com/nicolargo/glances)** · 5 merged<br>
-<sub>System monitor for the terminal. Docker disk use now counts every disk ([#4000](https://github.com/nicolargo/glances/pull/4000)).</sub>
+<a href="https://github.com/saadkamal/opensky"><img src="open-source/opensky.webp" width="100%" alt="Opensky"></a><br>
+**[Opensky](https://github.com/saadkamal/opensky)** · 5 merged<br>
+<sub>Voice control for your desktop. It now understands Spanish commands written as an exclamation ([#934](https://github.com/saadkamal/opensky/pull/934)).</sub>
 
 </td>
 <td width="33%" valign="top">
