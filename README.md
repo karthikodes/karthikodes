@@ -95,18 +95,18 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
-<a href="https://github.com/JerBouma/FinanceToolkit"><img src="open-source/financetoolkit.webp" width="100%" alt="FinanceToolkit"></a><br>
-**[FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)** · 5 merged<br>
-<sub>Financial analysis in Python. Portfolio files with tiny prices written with a comma, like 1,2e-08, can now be read ([#1168](https://github.com/JerBouma/FinanceToolkit/pull/1168)).</sub>
+<a href="https://github.com/webpro-nl/knip"><img src="open-source/knip.webp" width="100%" alt="Knip"></a><br>
+**[Knip](https://github.com/webpro-nl/knip)** · 5 merged<br>
+<sub>Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused ([#2712](https://github.com/webpro-nl/knip/pull/2712)).</sub>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-<a href="https://github.com/webpro-nl/knip"><img src="open-source/knip.webp" width="100%" alt="Knip"></a><br>
-**[Knip](https://github.com/webpro-nl/knip)** · 4 merged<br>
-<sub>Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused ([#2712](https://github.com/webpro-nl/knip/pull/2712)).</sub>
+<a href="https://github.com/JerBouma/FinanceToolkit"><img src="open-source/financetoolkit.webp" width="100%" alt="FinanceToolkit"></a><br>
+**[FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)** · 5 merged<br>
+<sub>Financial analysis in Python. Portfolio files with tiny prices written with a comma, like 1,2e-08, can now be read ([#1168](https://github.com/JerBouma/FinanceToolkit/pull/1168)).</sub>
 
 </td>
 <td width="33%" valign="top">
