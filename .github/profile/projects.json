@@ -32,7 +32,12 @@
       "date": "2026-12-26T09:56:44Z"
     }
   ],
-  "takenBack": [{ "repo": "o2sh/onefetch", "pull": 2008 }],
+  "takenBack": [
+    {
+      "repo": "o2sh/onefetch",
+      "pull": 2008
+    }
+  ],
   "tiles": [
     {
       "repo": "ashhart/TensorFold",
@@ -303,6 +308,15 @@
       "text": "A smart display behind a mirror. Canadian forecasts now show tonight's low, not tomorrow's high",
       "pulls": [
         4465
+      ]
+    },
+    {
+      "repo": "pikepdf/pikepdf",
+      "name": "pikepdf",
+      "picture": "pikepdf",
+      "text": "Reads and edits PDF files in Python. Choice lists in forms show their options again",
+      "pulls": [
+        831
       ]
     },
     {
