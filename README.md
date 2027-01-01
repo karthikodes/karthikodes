@@ -59,15 +59,8 @@ Projects I've contributed to, with one fix from each.
 <td width="33%" valign="top">
 
 <a href="https://github.com/ashhart/TensorFold"><img src="open-source/tensorfold.webp" width="100%" alt="TensorFold"></a><br>
-**[TensorFold](https://github.com/ashhart/TensorFold)** · 12 merged<br>
+**[TensorFold](https://github.com/ashhart/TensorFold)** · 10 merged<br>
 <sub>LLM inference engine. Qwen3.5 2B decodes about 10% faster on an M4 Max ([#6480](https://github.com/ashhart/TensorFold/pull/6480)).</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/saadkamal/opensky"><img src="open-source/opensky.webp" width="100%" alt="Opensky"></a><br>
-**[Opensky](https://github.com/saadkamal/opensky)** · 9 merged<br>
-<sub>Voice control for your desktop. It opens Movies on a Mac instead of a missing Videos folder ([#558](https://github.com/saadkamal/opensky/pull/558), [#563](https://github.com/saadkamal/opensky/pull/563)).</sub>
 
 </td>
 <td width="33%" valign="top">
@@ -75,6 +68,13 @@ Projects I've contributed to, with one fix from each.
 <a href="https://github.com/tw93/Mole"><img src="open-source/mole.webp" width="100%" alt="Mole"></a><br>
 **[Mole](https://github.com/tw93/Mole)** · 6 merged<br>
 <sub>Mac cleaner. It catches runaway apps on Macs with over 400 processes ([#2668](https://github.com/tw93/Mole/pull/2668)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/saadkamal/opensky"><img src="open-source/opensky.webp" width="100%" alt="Opensky"></a><br>
+**[Opensky](https://github.com/saadkamal/opensky)** · 5 merged<br>
+<sub>Voice control for your desktop. It now understands Spanish commands written as an exclamation ([#934](https://github.com/saadkamal/opensky/pull/934)).</sub>
 
 </td>
 </tr>
@@ -111,9 +111,25 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/webpro-nl/knip"><img src="open-source/knip.webp" width="100%" alt="Knip"></a><br>
+**[Knip](https://github.com/webpro-nl/knip)** · 3 merged<br>
+<sub>Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused ([#2712](https://github.com/webpro-nl/knip/pull/2712)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/Bash-it/bash-it"><img src="open-source/bash-it.webp" width="100%" alt="Bash-it"></a><br>
 **[Bash-it](https://github.com/Bash-it/bash-it)** · 3 merged<br>
 <sub>Add-ons and themes for the Bash terminal. Its search now marks every add-on that is turned on, not only aliases ([#2439](https://github.com/Bash-it/bash-it/pull/2439)).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://github.com/o2sh/onefetch"><img src="open-source/onefetch.webp" width="100%" alt="onefetch"></a><br>
+**[onefetch](https://github.com/o2sh/onefetch)** · 3 merged<br>
+<sub>Sums up a Git project in the terminal. Changes no longer drop out of its Pending line once they are staged ([#1995](https://github.com/o2sh/onefetch/pull/1995)).</sub>
 
 </td>
 <td width="33%" valign="top">
@@ -123,8 +139,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Trading hours of stock exchanges. Korea's late opening days are now right ([#573](https://github.com/rsheftel/pandas_market_calendars/pull/573)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/gyscos/cursive"><img src="open-source/cursive.webp" width="100%" alt="Cursive"></a><br>
@@ -132,6 +146,8 @@ Projects I've contributed to, with one fix from each.
 <sub>Windows and menus inside a terminal, for Rust programs. The Tab key now skips buttons that are turned off ([#939](https://github.com/gyscos/cursive/pull/939)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/ast-grep/ast-grep"><img src="open-source/ast-grep.webp" width="100%" alt="ast-grep"></a><br>
@@ -146,15 +162,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Reads web server logs in the terminal. Requests that an AWS load balancer turned away with 463 or 464 are now counted ([#3022](https://github.com/allinurl/goaccess/pull/3022)).</sub>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-<a href="https://github.com/webpro-nl/knip"><img src="open-source/knip.webp" width="100%" alt="Knip"></a><br>
-**[Knip](https://github.com/webpro-nl/knip)** · 2 merged<br>
-<sub>Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused ([#2712](https://github.com/webpro-nl/knip/pull/2712)).</sub>
-
-</td>
 <td width="33%" valign="top">
 
 <a href="https://github.com/rvben/rumdl"><img src="open-source/rumdl.webp" width="100%" alt="rumdl"></a><br>
@@ -162,6 +169,8 @@ Projects I've contributed to, with one fix from each.
 <sub>Checks and tidies Markdown files. A trailing comma no longer turns your settings off ([#1146](https://github.com/rvben/rumdl/pull/1146)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/unovue/reka-ui"><img src="open-source/reka-ui.webp" width="100%" alt="Reka UI"></a><br>
@@ -169,20 +178,11 @@ Projects I've contributed to, with one fix from each.
 <sub>Accessible building blocks for Vue apps. The arrow keys now work in its date picker even when today can't be picked ([#3695](https://github.com/unovue/reka-ui/pull/3695)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/jimp-dev/jimp"><img src="open-source/jimp.webp" width="100%" alt="Jimp"></a><br>
 **[Jimp](https://github.com/jimp-dev/jimp)** · 2 merged<br>
 <sub>Edits pictures from JavaScript. See-through colors written the modern way are no longer painted solid ([#1610](https://github.com/jimp-dev/jimp/pull/1610)).</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/o2sh/onefetch"><img src="open-source/onefetch.webp" width="100%" alt="onefetch"></a><br>
-**[onefetch](https://github.com/o2sh/onefetch)** · 2 merged<br>
-<sub>Sums up a Git project in the terminal. Changes no longer drop out of its Pending line once they are staged ([#1995](https://github.com/o2sh/onefetch/pull/1995)).</sub>
 
 </td>
 <td width="33%" valign="top">

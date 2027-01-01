@@ -1,43 +1,5 @@
 {
   "user": "karthikodes",
-  "landedInAnotherPull": [
-    {
-      "repo": "ashhart/TensorFold",
-      "pull": 10210,
-      "date": "2026-12-18T03:39:35Z"
-    },
-    {
-      "repo": "ashhart/TensorFold",
-      "pull": 10857,
-      "date": "2026-12-20T08:36:00Z"
-    },
-    {
-      "repo": "saadkamal/opensky",
-      "pull": 558,
-      "date": "2026-12-20T16:47:37Z"
-    },
-    {
-      "repo": "saadkamal/opensky",
-      "pull": 581,
-      "date": "2026-12-20T22:46:49Z"
-    },
-    {
-      "repo": "saadkamal/opensky",
-      "pull": 807,
-      "date": "2026-12-25T21:41:03Z"
-    },
-    {
-      "repo": "saadkamal/opensky",
-      "pull": 845,
-      "date": "2026-12-26T09:56:44Z"
-    }
-  ],
-  "takenBack": [
-    {
-      "repo": "o2sh/onefetch",
-      "pull": 2008
-    }
-  ],
   "tiles": [
     {
       "repo": "ashhart/TensorFold",
@@ -52,10 +14,9 @@
       "repo": "saadkamal/opensky",
       "name": "Opensky",
       "picture": "opensky",
-      "text": "Voice control for your desktop. It opens Movies on a Mac instead of a missing Videos folder",
+      "text": "Voice control for your desktop. It now understands Spanish commands written as an exclamation",
       "pulls": [
-        558,
-        563
+        934
       ]
     },
     {
