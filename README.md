@@ -72,13 +72,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/webpro-nl/knip"><img src="open-source/knip.webp" width="100%" alt="Knip"></a><br>
+**[Knip](https://github.com/webpro-nl/knip)** · 7 merged<br>
+<sub>Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused ([#2712](https://github.com/webpro-nl/knip/pull/2712)).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
 <a href="https://github.com/tw93/Mole"><img src="open-source/mole.webp" width="100%" alt="Mole"></a><br>
 **[Mole](https://github.com/tw93/Mole)** · 6 merged<br>
 <sub>Mac cleaner. It catches runaway apps on Macs with over 400 processes ([#2668](https://github.com/tw93/Mole/pull/2668)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/nicolargo/glances"><img src="open-source/glances.webp" width="100%" alt="Glances"></a><br>
@@ -91,13 +98,6 @@ Projects I've contributed to, with one fix from each.
 <a href="https://github.com/saadkamal/opensky"><img src="open-source/opensky.webp" width="100%" alt="Opensky"></a><br>
 **[Opensky](https://github.com/saadkamal/opensky)** · 5 merged<br>
 <sub>Voice control for your desktop. It now understands Spanish commands written as an exclamation ([#934](https://github.com/saadkamal/opensky/pull/934)).</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/webpro-nl/knip"><img src="open-source/knip.webp" width="100%" alt="Knip"></a><br>
-**[Knip](https://github.com/webpro-nl/knip)** · 5 merged<br>
-<sub>Finds unused files in JavaScript projects. Pages written in Markdown no longer count as unused ([#2712](https://github.com/webpro-nl/knip/pull/2712)).</sub>
 
 </td>
 </tr>
@@ -134,11 +134,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/rvben/rumdl"><img src="open-source/rumdl.webp" width="100%" alt="rumdl"></a><br>
+**[rumdl](https://github.com/rvben/rumdl)** · 3 merged<br>
+<sub>Checks and tidies Markdown files. A trailing comma no longer turns your settings off ([#1146](https://github.com/rvben/rumdl/pull/1146)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/Bash-it/bash-it"><img src="open-source/bash-it.webp" width="100%" alt="Bash-it"></a><br>
 **[Bash-it](https://github.com/Bash-it/bash-it)** · 3 merged<br>
 <sub>Add-ons and themes for the Bash terminal. Its search now marks every add-on that is turned on, not only aliases ([#2439](https://github.com/Bash-it/bash-it/pull/2439)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/o2sh/onefetch"><img src="open-source/onefetch.webp" width="100%" alt="onefetch"></a><br>
@@ -146,8 +155,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Sums up a Git project in the terminal. Changes no longer drop out of its Pending line once they are staged ([#1995](https://github.com/o2sh/onefetch/pull/1995)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/rsheftel/pandas_market_calendars"><img src="open-source/pandas-market-calendars.webp" width="100%" alt="pandas market calendars"></a><br>
@@ -162,20 +169,13 @@ Projects I've contributed to, with one fix from each.
 <sub>Searches and rewrites code by its structure. In a Vue or HTML file it now saves the changes to every script, not only the last one ([#3218](https://github.com/ast-grep/ast-grep/pull/3218)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/allinurl/goaccess"><img src="open-source/goaccess.webp" width="100%" alt="GoAccess"></a><br>
 **[GoAccess](https://github.com/allinurl/goaccess)** · 2 merged<br>
 <sub>Reads web server logs in the terminal. Requests that an AWS load balancer turned away with 463 or 464 are now counted ([#3022](https://github.com/allinurl/goaccess/pull/3022)).</sub>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-<a href="https://github.com/rvben/rumdl"><img src="open-source/rumdl.webp" width="100%" alt="rumdl"></a><br>
-**[rumdl](https://github.com/rvben/rumdl)** · 2 merged<br>
-<sub>Checks and tidies Markdown files. A trailing comma no longer turns your settings off ([#1146](https://github.com/rvben/rumdl/pull/1146)).</sub>
 
 </td>
 <td width="33%" valign="top">
@@ -195,7 +195,7 @@ Projects I've contributed to, with one fix from each.
 </tr>
 </table>
 
-Also merged: [code2prompt](https://github.com/mufeedvh/code2prompt) (4), [CodexBar](https://github.com/steipete/CodexBar) (2), [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Mago](https://github.com/carthage-software/mago) (2), [Recast](https://github.com/benjamn/recast) (2), [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (2), [Black](https://github.com/psf/black) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [compromise](https://github.com/spencermountain/compromise) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [bpython](https://github.com/bpython/bpython) (1), [pikepdf](https://github.com/pikepdf/pikepdf) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1), [learnGitBranching](https://github.com/pcottle/learnGitBranching) (1), [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) (1), [jscpd](https://github.com/kucherenko/jscpd) (1).
+Also merged: [code2prompt](https://github.com/mufeedvh/code2prompt) (4), [CodexBar](https://github.com/steipete/CodexBar) (2), [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Mago](https://github.com/carthage-software/mago) (2), [bpython](https://github.com/bpython/bpython) (2), [Recast](https://github.com/benjamn/recast) (2), [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (2), [Black](https://github.com/psf/black) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [compromise](https://github.com/spencermountain/compromise) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [pikepdf](https://github.com/pikepdf/pikepdf) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1), [learnGitBranching](https://github.com/pcottle/learnGitBranching) (1), [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) (1), [jscpd](https://github.com/kucherenko/jscpd) (1), [Pake](https://github.com/tw93/Pake) (1), [Gladys](https://github.com/GladysAssistant/Gladys) (1), [schemastore](https://github.com/SchemaStore/schemastore) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
