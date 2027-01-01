@@ -73,7 +73,7 @@ Projects I've contributed to, with one fix from each.
 <td width="33%" valign="top">
 
 <a href="https://github.com/tw93/Mole"><img src="open-source/mole.webp" width="100%" alt="Mole"></a><br>
-**[Mole](https://github.com/tw93/Mole)** · 5 merged<br>
+**[Mole](https://github.com/tw93/Mole)** · 6 merged<br>
 <sub>Mac cleaner. It catches runaway apps on Macs with over 400 processes ([#2668](https://github.com/tw93/Mole/pull/2668)).</sub>
 
 </td>
