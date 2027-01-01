@@ -89,7 +89,7 @@ Projects I've contributed to, with one fix from each.
 <td width="33%" valign="top">
 
 <a href="https://github.com/opengeos/GeoLibre"><img src="open-source/geolibre.webp" width="100%" alt="GeoLibre"></a><br>
-**[GeoLibre](https://github.com/opengeos/GeoLibre)** · 4 merged<br>
+**[GeoLibre](https://github.com/opengeos/GeoLibre)** · 5 merged<br>
 <sub>Maps and geodata in the browser. Cities with negative coordinates no longer go missing after a CSV export ([#4341](https://github.com/opengeos/GeoLibre/pull/4341)).</sub>
 
 </td>
