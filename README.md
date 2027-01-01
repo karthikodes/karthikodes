@@ -111,16 +111,16 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
-<a href="https://github.com/thedotmack/claude-mem"><img src="open-source/claude-mem.webp" width="100%" alt="claude-mem"></a><br>
-**[claude-mem](https://github.com/thedotmack/claude-mem)** · 3 merged<br>
-<sub>Memory for coding agents. It no longer stops saving when your network uses a proxy ([#7967](https://github.com/thedotmack/claude-mem/pull/7967)).</sub>
+<a href="https://github.com/gyscos/cursive"><img src="open-source/cursive.webp" width="100%" alt="Cursive"></a><br>
+**[Cursive](https://github.com/gyscos/cursive)** · 4 merged<br>
+<sub>Windows and menus inside a terminal, for Rust programs. The Tab key now skips buttons that are turned off ([#939](https://github.com/gyscos/cursive/pull/939)).</sub>
 
 </td>
 <td width="33%" valign="top">
 
-<a href="https://github.com/gyscos/cursive"><img src="open-source/cursive.webp" width="100%" alt="Cursive"></a><br>
-**[Cursive](https://github.com/gyscos/cursive)** · 3 merged<br>
-<sub>Windows and menus inside a terminal, for Rust programs. The Tab key now skips buttons that are turned off ([#939](https://github.com/gyscos/cursive/pull/939)).</sub>
+<a href="https://github.com/thedotmack/claude-mem"><img src="open-source/claude-mem.webp" width="100%" alt="claude-mem"></a><br>
+**[claude-mem](https://github.com/thedotmack/claude-mem)** · 3 merged<br>
+<sub>Memory for coding agents. It no longer stops saving when your network uses a proxy ([#7967](https://github.com/thedotmack/claude-mem/pull/7967)).</sub>
 
 </td>
 </tr>
@@ -195,7 +195,7 @@ Projects I've contributed to, with one fix from each.
 </tr>
 </table>
 
-Also merged: [code2prompt](https://github.com/mufeedvh/code2prompt) (4), [CodexBar](https://github.com/steipete/CodexBar) (2), [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Mago](https://github.com/carthage-software/mago) (2), [Black](https://github.com/psf/black) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [compromise](https://github.com/spencermountain/compromise) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [bpython](https://github.com/bpython/bpython) (1), [Recast](https://github.com/benjamn/recast) (1), [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (1), [pikepdf](https://github.com/pikepdf/pikepdf) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1), [learnGitBranching](https://github.com/pcottle/learnGitBranching) (1).
+Also merged: [code2prompt](https://github.com/mufeedvh/code2prompt) (4), [CodexBar](https://github.com/steipete/CodexBar) (2), [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Mago](https://github.com/carthage-software/mago) (2), [Recast](https://github.com/benjamn/recast) (2), [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (2), [Black](https://github.com/psf/black) (1), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [redis-rs](https://github.com/redis-rs/redis-rs) (1), [compromise](https://github.com/spencermountain/compromise) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [bpython](https://github.com/bpython/bpython) (1), [pikepdf](https://github.com/pikepdf/pikepdf) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1), [learnGitBranching](https://github.com/pcottle/learnGitBranching) (1), [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) (1), [jscpd](https://github.com/kucherenko/jscpd) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
