@@ -157,11 +157,20 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/unovue/reka-ui"><img src="open-source/reka-ui.webp" width="100%" alt="Reka UI"></a><br>
+**[Reka UI](https://github.com/unovue/reka-ui)** · 3 merged<br>
+<sub>Accessible building blocks for Vue apps. The arrow keys now work in its date picker even when today can't be picked ([#3695](https://github.com/unovue/reka-ui/pull/3695)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/o2sh/onefetch"><img src="open-source/onefetch.webp" width="100%" alt="onefetch"></a><br>
 **[onefetch](https://github.com/o2sh/onefetch)** · 3 merged<br>
 <sub>Sums up a Git project in the terminal. Changes no longer drop out of its Pending line once they are staged ([#1995](https://github.com/o2sh/onefetch/pull/1995)).</sub>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/rsheftel/pandas_market_calendars"><img src="open-source/pandas-market-calendars.webp" width="100%" alt="pandas market calendars"></a><br>
@@ -169,8 +178,6 @@ Projects I've contributed to, with one fix from each.
 <sub>Trading hours of stock exchanges. Korea's late opening days are now right ([#573](https://github.com/rsheftel/pandas_market_calendars/pull/573)).</sub>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 <a href="https://github.com/psf/black"><img src="open-source/black.webp" width="100%" alt="Black"></a><br>
@@ -185,17 +192,10 @@ Projects I've contributed to, with one fix from each.
 <sub>The Redis database for Rust programs. A failed step no longer cancels the one after it ([#2791](https://github.com/redis-rs/redis-rs/pull/2791)).</sub>
 
 </td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/spencermountain/compromise"><img src="open-source/compromise.webp" width="100%" alt="compromise"></a><br>
-**[compromise](https://github.com/spencermountain/compromise)** · 2 merged<br>
-<sub>Understands English text in JavaScript. A search now finds words that stand in different sentences of a paragraph ([#1473](https://github.com/spencermountain/compromise/pull/1473)).</sub>
-
-</td>
 </tr>
 </table>
 
-Also merged: [CodexBar](https://github.com/steipete/CodexBar) (2), [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Mago](https://github.com/carthage-software/mago) (2), [ast-grep](https://github.com/ast-grep/ast-grep) (2), [GoAccess](https://github.com/allinurl/goaccess) (2), [Reka UI](https://github.com/unovue/reka-ui) (2), [Jimp](https://github.com/jimp-dev/jimp) (2), [bpython](https://github.com/bpython/bpython) (2), [Recast](https://github.com/benjamn/recast) (2), [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (2), [pikepdf](https://github.com/pikepdf/pikepdf) (2), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1), [learnGitBranching](https://github.com/pcottle/learnGitBranching) (1), [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) (1), [jscpd](https://github.com/kucherenko/jscpd) (1), [Pake](https://github.com/tw93/Pake) (1), [Gladys](https://github.com/GladysAssistant/Gladys) (1), [schemastore](https://github.com/SchemaStore/schemastore) (1), [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) (1).
+Also merged: [CodexBar](https://github.com/steipete/CodexBar) (2), [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Mago](https://github.com/carthage-software/mago) (2), [ast-grep](https://github.com/ast-grep/ast-grep) (2), [GoAccess](https://github.com/allinurl/goaccess) (2), [Jimp](https://github.com/jimp-dev/jimp) (2), [compromise](https://github.com/spencermountain/compromise) (2), [bpython](https://github.com/bpython/bpython) (2), [Recast](https://github.com/benjamn/recast) (2), [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (2), [pikepdf](https://github.com/pikepdf/pikepdf) (2), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1), [learnGitBranching](https://github.com/pcottle/learnGitBranching) (1), [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) (1), [jscpd](https://github.com/kucherenko/jscpd) (1), [Pake](https://github.com/tw93/Pake) (1), [Gladys](https://github.com/GladysAssistant/Gladys) (1), [schemastore](https://github.com/SchemaStore/schemastore) (1), [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) (1), [markmap](https://github.com/markmap/markmap) (1), [ron](https://github.com/ron-rs/ron) (1), [pdfkit](https://github.com/foliojs/pdfkit) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
