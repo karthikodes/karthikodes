@@ -173,6 +173,13 @@ Projects I've contributed to, with one fix from each.
 <tr>
 <td width="33%" valign="top">
 
+<a href="https://github.com/bpython/bpython"><img src="open-source/bpython.webp" width="100%" alt="bpython"></a><br>
+**[bpython](https://github.com/bpython/bpython)** · 3 merged<br>
+<sub>A friendlier Python prompt. It now suggests names after an index like cities[-1] ([#1103](https://github.com/bpython/bpython/pull/1103)).</sub>
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/MagicMirrorOrg/MagicMirror"><img src="open-source/magicmirror.webp" width="100%" alt="MagicMirror"></a><br>
 **[MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror)** · 3 merged<br>
 <sub>A smart display behind a mirror. Canadian forecasts now show tonight's low, not tomorrow's high ([#4465](https://github.com/MagicMirrorOrg/MagicMirror/pull/4465)).</sub>
@@ -180,22 +187,15 @@ Projects I've contributed to, with one fix from each.
 </td>
 <td width="33%" valign="top">
 
-<a href="https://github.com/rsheftel/pandas_market_calendars"><img src="open-source/pandas-market-calendars.webp" width="100%" alt="pandas market calendars"></a><br>
-**[pandas market calendars](https://github.com/rsheftel/pandas_market_calendars)** · 3 merged<br>
-<sub>Trading hours of stock exchanges. Korea's late opening days are now right ([#573](https://github.com/rsheftel/pandas_market_calendars/pull/573)).</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/psf/black"><img src="open-source/black.webp" width="100%" alt="Black"></a><br>
-**[Black](https://github.com/psf/black)** · 2 merged<br>
-<sub>Python code formatter. Its preview style no longer crashes on some f-strings in match statements ([#5956](https://github.com/psf/black/pull/5956)).</sub>
+<a href="https://github.com/carthage-software/mago"><img src="open-source/mago.webp" width="100%" alt="Mago"></a><br>
+**[Mago](https://github.com/carthage-software/mago)** · 3 merged<br>
+<sub>Checks and formats PHP code. The formatter no longer deletes some comments ([#3212](https://github.com/carthage-software/mago/pull/3212)).</sub>
 
 </td>
 </tr>
 </table>
 
-Also merged: [CodexBar](https://github.com/steipete/CodexBar) (2), [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [Mago](https://github.com/carthage-software/mago) (2), [ast-grep](https://github.com/ast-grep/ast-grep) (2), [GoAccess](https://github.com/allinurl/goaccess) (2), [Jimp](https://github.com/jimp-dev/jimp) (2), [redis-rs](https://github.com/redis-rs/redis-rs) (2), [compromise](https://github.com/spencermountain/compromise) (2), [bpython](https://github.com/bpython/bpython) (2), [Recast](https://github.com/benjamn/recast) (2), [pikepdf](https://github.com/pikepdf/pikepdf) (2), [markmap](https://github.com/markmap/markmap) (2), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1), [learnGitBranching](https://github.com/pcottle/learnGitBranching) (1), [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) (1), [jscpd](https://github.com/kucherenko/jscpd) (1), [Pake](https://github.com/tw93/Pake) (1), [Gladys](https://github.com/GladysAssistant/Gladys) (1), [schemastore](https://github.com/SchemaStore/schemastore) (1), [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) (1), [ron](https://github.com/ron-rs/ron) (1), [pdfkit](https://github.com/foliojs/pdfkit) (1).
+Also merged: [pandas market calendars](https://github.com/rsheftel/pandas_market_calendars) (3), [CodexBar](https://github.com/steipete/CodexBar) (2), [wavesurfer](https://github.com/katspaugh/wavesurfer.js) (2), [folium](https://github.com/python-visualization/folium) (2), [docmd](https://github.com/docmd-io/docmd) (2), [ast-grep](https://github.com/ast-grep/ast-grep) (2), [Black](https://github.com/psf/black) (2), [GoAccess](https://github.com/allinurl/goaccess) (2), [Jimp](https://github.com/jimp-dev/jimp) (2), [redis-rs](https://github.com/redis-rs/redis-rs) (2), [compromise](https://github.com/spencermountain/compromise) (2), [Recast](https://github.com/benjamn/recast) (2), [pikepdf](https://github.com/pikepdf/pikepdf) (2), [markmap](https://github.com/markmap/markmap) (2), [Slidev](https://github.com/slidevjs/slidev) (1), [Browserslist](https://github.com/browserslist/browserslist) (1), [Starlight](https://github.com/withastro/starlight) (1), [oha](https://github.com/hatoo/oha) (1), [js-joda](https://github.com/js-joda/js-joda) (1), [rhai](https://github.com/rhaiscript/rhai) (1), [pyecharts](https://github.com/pyecharts/pyecharts) (1), [learnGitBranching](https://github.com/pcottle/learnGitBranching) (1), [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) (1), [jscpd](https://github.com/kucherenko/jscpd) (1), [Pake](https://github.com/tw93/Pake) (1), [Gladys](https://github.com/GladysAssistant/Gladys) (1), [schemastore](https://github.com/SchemaStore/schemastore) (1), [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) (1), [ron](https://github.com/ron-rs/ron) (1), [pdfkit](https://github.com/foliojs/pdfkit) (1).
 
 <sub>Pictures of the tools, most of them from the projects themselves.</sub>
 
